@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1795942826093,
-    "lastUpdateHuman": "2026-11-29 09:00:26 UTC",
+    "lastUpdate": 1795973905062,
+    "lastUpdateHuman": "2026-11-29 17:38:25 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1096,6 +1096,12 @@
         {
           "tier": "LT4",
           "at": 1792350334138
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "LT5",
+          "at": 1795965271413
         }
       ]
     },
@@ -4674,7 +4680,7 @@
     "region": "NA"
   },
   "977268558427988008": {
-    "nick": "HK_Shiro",
+    "nick": "Shiroqz",
     "modes": {
       "nethpot": [
         {
@@ -6898,7 +6904,7 @@
     "region": "NA"
   },
   "1332489936863236250": {
-    "nick": "ImTier2",
+    "nick": "xzTito_JACKS5ON",
     "modes": {
       "nethpot": [
         {
@@ -9944,7 +9950,14 @@
   },
   "784271806281809924": {
     "nick": "minanp",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1795970325174
+        }
+      ]
+    },
     "region": "NA/SA"
   },
   "1537898593871073331": {
@@ -13491,7 +13504,7 @@
     "region": "NA"
   },
   "1115290525604532294": {
-    "nick": "SAMURAII001",
+    "nick": "Samuraii001",
     "modes": {},
     "region": "AS"
   },
@@ -17864,6 +17877,10 @@
         {
           "tier": "HT5",
           "at": 1795477667772
+        },
+        {
+          "tier": "LT5",
+          "at": 1795970816825
         }
       ]
     },
@@ -17882,7 +17899,7 @@
     "region": "NA/AS"
   },
   "1354932818836459553": {
-    "nick": "medicencorreaxd",
+    "nick": "rtmAutG3mblPayMe",
     "modes": {},
     "region": "SA"
   },
@@ -18002,7 +18019,14 @@
   },
   "899008666454335538": {
     "nick": "xqstyle",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1795972252773
+        }
+      ]
+    },
     "region": "SA"
   },
   "1458921889324863580": {
@@ -18336,5 +18360,27 @@
       ]
     },
     "region": "SA"
+  },
+  "1211086055579721828": {
+    "nick": "Apurado",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1795964464428
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "665990422501523456": {
+    "nick": "asdddddddd",
+    "modes": {},
+    "region": "NA"
+  },
+  "1575270144572137527": {
+    "nick": "Marrlow_111",
+    "modes": {},
+    "region": "NA"
   }
 }

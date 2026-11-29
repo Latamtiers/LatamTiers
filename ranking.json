@@ -5463,6 +5463,24 @@
     "tester": null,
     "staff": null
   },
+  "1211086055579721828": {
+    "nick": "Apurado",
+    "region": "NA",
+    "tiers": {
+      "NETHPOT": {
+        "tier": "HT4",
+        "obtained_at": "2026-11-29T15:01:04.428622+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "04b58207-745f-4799-818d-e1119d2f0343",
+    "peaks": {
+      "NETHPOT": "HT4"
+    },
+    "tester": null,
+    "staff": null
+  },
   "930597205918777375": {
     "nick": "Fabr1xx",
     "region": "SA",
@@ -7175,8 +7193,8 @@
     "region": "NA/SA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "HT5",
-        "obtained_at": "2026-11-23T23:47:47.772327+00:00"
+        "tier": "LT5",
+        "obtained_at": "2026-11-29T16:46:56.825180+00:00"
       },
       "MAZO": {
         "tier": "LT5",
@@ -9837,7 +9855,7 @@
     "staff": null
   },
   "1115290525604532294": {
-    "nick": "SAMURAII001",
+    "nick": "Samuraii001",
     "region": "AS",
     "tiers": {
       "DIAMOND POT": {
@@ -11731,10 +11749,28 @@
   "784271806281809924": {
     "nick": "minanp",
     "region": "NA/SA",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2026-11-29T16:38:45.174318+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "65973a88-785b-48f0-9635-ef3657bdf4ea",
+    "peaks": {
+      "CRYSTAL": "LT3"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "665990422501523456": {
+    "nick": "asdddddddd",
+    "region": "NA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "79e0974e-fca4-4673-a598-d0f4fff8f0f7",
     "peaks": {},
     "tester": null,
     "staff": null
@@ -16218,6 +16254,10 @@
       "SWORD": {
         "tier": "HT5",
         "obtained_at": "2026-10-11T23:35:55.516542+00:00"
+      },
+      "NETHPOT": {
+        "tier": "LT5",
+        "obtained_at": "2026-11-29T15:14:31.413351+00:00"
       }
     },
     "verificado": true,
@@ -16225,7 +16265,8 @@
     "uuid": null,
     "peaks": {
       "SWORD": "HT5",
-      "UHC": "LT4"
+      "UHC": "LT4",
+      "NETHPOT": "LT5"
     },
     "tester": null,
     "staff": null
@@ -16817,7 +16858,7 @@
       "modalidades": [
         "NETHPOT"
       ],
-      "tests": 273
+      "tests": 278
     },
     "staff": null
   },
@@ -18187,7 +18228,7 @@
     "staff": null
   },
   "1354932818836459553": {
-    "nick": "medicencorreaxd",
+    "nick": "rtmAutG3mblPayMe",
     "region": "SA",
     "tiers": {
       "DIAMOND POT": {
@@ -19911,7 +19952,7 @@
     "staff": null
   },
   "1332489936863236250": {
-    "nick": "ImTier2",
+    "nick": "xzTito_JACKS5ON",
     "region": "NA",
     "tiers": {
       "SWORD": {
@@ -21576,6 +21617,17 @@
     "peaks": {
       "UHC": "HT4"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1575270144572137527": {
+    "nick": "Marrlow_111",
+    "region": "NA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "c3996ab2-de27-47da-a163-5ce34156f4e1",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -24154,7 +24206,7 @@
     "staff": null
   },
   "977268558427988008": {
-    "nick": "HK_Shiro",
+    "nick": "Shiroqz",
     "region": "NA",
     "tiers": {
       "NETHPOT": {
@@ -24163,8 +24215,8 @@
       }
     },
     "verificado": true,
-    "cuenta": "cracked",
-    "uuid": null,
+    "cuenta": "premium",
+    "uuid": "cec5d367-a224-4251-a1eb-50c8a91a9512",
     "peaks": {
       "NETHPOT": "LT4"
     },
@@ -25224,7 +25276,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 153
+      "tests": 155
     },
     "staff": {
       "rango": "Discord Mod"
@@ -26958,11 +27010,18 @@
   "899008666454335538": {
     "nick": "xqstyle",
     "region": "SA",
-    "tiers": {},
+    "tiers": {
+      "NETHPOT": {
+        "tier": "HT5",
+        "obtained_at": "2026-11-29T17:10:52.773186+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "cracked",
     "uuid": null,
-    "peaks": {},
+    "peaks": {
+      "NETHPOT": "HT5"
+    },
     "tester": null,
     "staff": null
   },
