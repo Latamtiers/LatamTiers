@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796012333939,
-    "lastUpdateHuman": "2026-11-30 04:18:53 UTC",
+    "lastUpdate": 1796053481540,
+    "lastUpdateHuman": "2026-11-30 15:44:41 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -5138,7 +5138,7 @@
     "region": "SA"
   },
   "1013199080240975953": {
-    "nick": "CryMJ",
+    "nick": "7StrafeGodHT3z",
     "modes": {
       "nethpot": [
         {
@@ -17258,7 +17258,14 @@
   },
   "750679656906227843": {
     "nick": "Tazooh",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1796044949341
+        }
+      ]
+    },
     "region": "EU"
   },
   "828389109386575902": {
@@ -18518,5 +18525,29 @@
     "nick": "DvidxL",
     "modes": {},
     "region": "NA"
+  },
+  "1486127650970927235": {
+    "nick": "Nwrx",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT5",
+          "at": 1796049898895
+        }
+      ]
+    },
+    "region": "NA/SA"
+  },
+  "1436697499187413062": {
+    "nick": "goatbtw",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796048401602
+        }
+      ]
+    },
+    "region": "EU"
   }
 }
