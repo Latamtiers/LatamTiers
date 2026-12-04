@@ -531,7 +531,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 10
+      "tests": 14
     },
     "staff": null
   },
@@ -2085,9 +2085,7 @@
       "CRYSTAL": "LT4"
     },
     "tester": null,
-    "staff": {
-      "rango": "Regulador"
-    }
+    "staff": null
   },
   "1291695997642084366": {
     "nick": "Hearts4Nym",
@@ -10456,8 +10454,8 @@
         "obtained_at": "2026-11-28T16:38:07.158753+00:00"
       },
       "MAZO": {
-        "tier": "LT4",
-        "obtained_at": "2026-11-29T00:02:06.112632+00:00"
+        "tier": "HT4",
+        "obtained_at": "2026-12-04T18:01:55.263440+00:00"
       },
       "NETHPOT": {
         "tier": "LT4",
@@ -10474,7 +10472,7 @@
     "peaks": {
       "CRYSTAL": "LT3",
       "DIAMOND POT": "HT4",
-      "MAZO": "LT4",
+      "MAZO": "HT4",
       "NETHPOT": "LT4",
       "UHC": "HT5",
       "SWORD": "LT4"
@@ -10742,6 +10740,29 @@
     "uuid": "7d8c4253-0eaf-42fd-9498-7bb3b1fa2bc6",
     "peaks": {
       "SWORD": "LT5"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1011022141090701312": {
+    "nick": "MarlowwwFyles",
+    "region": "NA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-04T19:08:19.495312+00:00"
+      },
+      "MAZO": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-04T19:02:28.283834+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "1ab04c3a-e461-4304-b29b-9af680465c38",
+    "peaks": {
+      "MAZO": "LT3",
+      "CRYSTAL": "LT3"
     },
     "tester": null,
     "staff": null
@@ -14457,6 +14478,17 @@
     "peaks": {
       "SWORD": "HT3"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1423767170529099936": {
+    "nick": "Cleancheater",
+    "region": "EU",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "d16cad05-5b23-4127-a8ed-64e808ef057d",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -18224,15 +18256,15 @@
     "region": "EU",
     "tiers": {
       "MAZO": {
-        "tier": "HT5",
-        "obtained_at": "2026-10-25T03:40:52.947960+00:00"
+        "tier": "LT4",
+        "obtained_at": "2026-12-04T17:24:54.301597+00:00"
       }
     },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "311c802c-7a7b-4087-abb6-28f7fea09043",
     "peaks": {
-      "MAZO": "HT5"
+      "MAZO": "LT4"
     },
     "tester": null,
     "staff": null
@@ -20040,7 +20072,7 @@
       "modalidades": [
         "NETHPOT"
       ],
-      "tests": 3
+      "tests": 4
     },
     "staff": null
   },
@@ -21759,7 +21791,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 20
+      "tests": 21
     },
     "staff": null
   },
@@ -22738,6 +22770,17 @@
     "peaks": {
       "CRYSTAL": "LT4"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1081566461832736778": {
+    "nick": "Shinizaki",
+    "region": "NA/SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "de2b5478-f7a2-4684-8ec8-6807eb47e897",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -24625,7 +24668,7 @@
     "staff": null
   },
   "1297383699880480840": {
-    "nick": "AftherRun",
+    "nick": "pedrinmalado",
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
@@ -24723,6 +24766,17 @@
     "peaks": {
       "NETHPOT": "HT3"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1520597138072015005": {
+    "nick": "Uwu407152",
+    "region": "SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "cracked",
+    "uuid": null,
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -26498,6 +26552,10 @@
         "tier": "LT3",
         "obtained_at": "2026-12-03T12:41:12.101957+00:00"
       },
+      "MAZO": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-04T17:45:44.520138+00:00"
+      },
       "NETHPOT": {
         "tier": "HT4",
         "obtained_at": "2026-11-30T14:20:01.602795+00:00"
@@ -26513,7 +26571,8 @@
     "peaks": {
       "NETHPOT": "HT4",
       "DIAMOND POT": "HT5",
-      "CRYSTAL": "LT3"
+      "CRYSTAL": "LT3",
+      "MAZO": "LT3"
     },
     "tester": null,
     "staff": null

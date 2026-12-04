@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796391294090,
-    "lastUpdateHuman": "2026-12-04 13:34:54 UTC",
+    "lastUpdate": 1796420225334,
+    "lastUpdateHuman": "2026-12-04 21:37:05 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -8873,7 +8873,7 @@
     "region": "NA"
   },
   "1297383699880480840": {
-    "nick": "AftherRun",
+    "nick": "pedrinmalado",
     "modes": {
       "crystal": [
         {
@@ -19223,6 +19223,33 @@
   },
   "1013528717806542900": {
     "nick": "ryukszxd",
+    "modes": {},
+    "region": "SA"
+  },
+  "1011022141090701312": {
+    "nick": "MarlowwwFyles",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1796411299495
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1423767170529099936": {
+    "nick": "Cleancheater",
+    "modes": {},
+    "region": "EU"
+  },
+  "1081566461832736778": {
+    "nick": "Shinizaki",
+    "modes": {},
+    "region": "NA/SA"
+  },
+  "1520597138072015005": {
+    "nick": "Uwu407152",
     "modes": {},
     "region": "SA"
   }
