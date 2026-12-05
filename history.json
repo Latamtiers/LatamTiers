@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796439790974,
-    "lastUpdateHuman": "2026-12-05 03:03:10 UTC",
+    "lastUpdate": 1796471127787,
+    "lastUpdateHuman": "2026-12-05 11:45:27 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -484,6 +484,12 @@
         {
           "tier": "LT4",
           "at": 1794188840512
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1796451794583
         }
       ]
     },
@@ -1250,7 +1256,7 @@
     "region": "SA"
   },
   "1178801089060024421": {
-    "nick": "frosteado",
+    "nick": "FrostSixSeven",
     "modes": {
       "uhc": [
         {
@@ -4284,7 +4290,7 @@
     "region": "SA"
   },
   "1510693316663054507": {
-    "nick": "clvwer_",
+    "nick": "quacks_78",
     "modes": {
       "crystal": [
         {
@@ -4978,7 +4984,7 @@
     "region": "NA"
   },
   "1459408074635739311": {
-    "nick": "_ls4",
+    "nick": "Keptras",
     "modes": {
       "crystal": [
         {
@@ -10679,7 +10685,14 @@
   },
   "1327055230109745282": {
     "nick": "PogoLivers",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT4",
+          "at": 1796442342954
+        }
+      ]
+    },
     "region": "NA"
   },
   "985738258514345986": {
@@ -11404,6 +11417,10 @@
         {
           "tier": "HT4",
           "at": 1795646858925
+        },
+        {
+          "tier": "LT4",
+          "at": 1796441627507
         }
       ]
     },
@@ -11896,7 +11913,7 @@
     "region": "EU"
   },
   "1189234747872919605": {
-    "nick": "v_vr",
+    "nick": "frankparins",
     "modes": {
       "sword": [
         {
@@ -12078,7 +12095,7 @@
     "region": "NA"
   },
   "1291695997642084366": {
-    "nick": "Hearts4Nym",
+    "nick": "z3nxn",
     "modes": {
       "uhc": [
         {
@@ -17355,7 +17372,14 @@
   },
   "1269068328232681587": {
     "nick": "PlanetTheCatgirl",
-    "modes": {},
+    "modes": {
+      "sword": [
+        {
+          "tier": "HT4",
+          "at": 1796446594462
+        }
+      ]
+    },
     "region": "NA"
   },
   "1491830987259117678": {
@@ -18391,6 +18415,10 @@
         {
           "tier": "HT5",
           "at": 1795972252773
+        },
+        {
+          "tier": "LT4",
+          "at": 1796452521217
         }
       ]
     },
@@ -19050,7 +19078,7 @@
     "region": "NA/SA"
   },
   "1444875157595357226": {
-    "nick": "_korusC",
+    "nick": "Koriis",
     "modes": {
       "crystal": [
         {
@@ -19167,7 +19195,14 @@
   },
   "1096306264386048022": {
     "nick": "R4phxx",
-    "modes": {},
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1796447180743
+        }
+      ]
+    },
     "region": "SA"
   },
   "1231381667726491742": {
@@ -19200,7 +19235,7 @@
     "region": "NA/EU"
   },
   "1372978930411372619": {
-    "nick": "Cacheado67",
+    "nick": "Cacheado_",
     "modes": {
       "nethpot": [
         {
@@ -19280,7 +19315,14 @@
   },
   "615824608649805824": {
     "nick": "papasconqueso23",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT4",
+          "at": 1796452200491
+        }
+      ]
+    },
     "region": "NA/SA"
   },
   "1013528717806542900": {
@@ -19373,6 +19415,40 @@
         }
       ]
     },
+    "region": "NA/SA"
+  },
+  "1401332438034157692": {
+    "nick": "Nhtni2",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1796452429410
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1320114445153992725": {
+    "nick": "Francompa",
+    "modes": {},
+    "region": "NA/SA"
+  },
+  "717981398622797844": {
+    "nick": "16kkk",
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1796447690357
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1322706962701484092": {
+    "nick": "EllernatePVP",
+    "modes": {},
     "region": "NA/SA"
   }
 }
