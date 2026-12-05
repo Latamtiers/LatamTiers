@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796471127787,
-    "lastUpdateHuman": "2026-12-05 11:45:27 UTC",
+    "lastUpdate": 1796499136425,
+    "lastUpdateHuman": "2026-12-05 19:32:16 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -2729,7 +2729,7 @@
     "region": "NA"
   },
   "1440178637054672956": {
-    "nick": "gossinery",
+    "nick": "illovenothing",
     "modes": {
       "uhc": [
         {
@@ -7433,7 +7433,7 @@
     "region": "NA"
   },
   "1188919173720580156": {
-    "nick": "__cieciorka",
+    "nick": "Z4pomni3nie_",
     "modes": {},
     "region": "EU"
   },
@@ -13214,6 +13214,12 @@
           "tier": "LT3",
           "at": 1792899652947
         }
+      ],
+      "nethpot": [
+        {
+          "tier": "LT3",
+          "at": 1796490840240
+        }
       ]
     },
     "region": "SA"
@@ -14830,6 +14836,10 @@
         {
           "tier": "LT4",
           "at": 1795477671474
+        },
+        {
+          "tier": "HT5",
+          "at": 1796490062729
         }
       ],
       "uhc": [
@@ -19260,7 +19270,14 @@
   },
   "1518674444459970763": {
     "nick": "NcTz_",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1796478643353
+        }
+      ]
+    },
     "region": "AS"
   },
   "1329524352365891606": {
@@ -19424,6 +19441,12 @@
         {
           "tier": "LT5",
           "at": 1796452429410
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796479432576
         }
       ]
     },

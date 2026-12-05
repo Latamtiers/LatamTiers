@@ -229,8 +229,8 @@
         "obtained_at": "2026-11-10T06:17:40.459875+00:00"
       },
       "NETHPOT": {
-        "tier": "LT4",
-        "obtained_at": "2026-11-23T23:47:51.474473+00:00"
+        "tier": "HT5",
+        "obtained_at": "2026-12-05T17:01:02.729376+00:00"
       },
       "DIAMOND POT": {
         "tier": "HT5",
@@ -5983,7 +5983,7 @@
       "modalidades": [
         "NETHPOT"
       ],
-      "tests": 13
+      "tests": 16
     },
     "staff": null
   },
@@ -6188,13 +6188,18 @@
       "CRYSTAL": {
         "tier": "LT5",
         "obtained_at": "2026-12-05T06:33:49.410019+00:00"
+      },
+      "NETHPOT": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-05T14:03:52.576637+00:00"
       }
     },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "3edd93fa-6e66-44ee-973c-29cbe488b32b",
     "peaks": {
-      "CRYSTAL": "LT5"
+      "CRYSTAL": "LT5",
+      "NETHPOT": "HT4"
     },
     "tester": null,
     "staff": null
@@ -6528,6 +6533,10 @@
       "MAZO": {
         "tier": "LT4",
         "obtained_at": "2026-10-25T03:40:52.947960+00:00"
+      },
+      "NETHPOT": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-05T17:14:00.240115+00:00"
       }
     },
     "verificado": true,
@@ -6535,7 +6544,8 @@
     "uuid": "138f8b68-9208-462b-ac0d-0faff2778f53",
     "peaks": {
       "MAZO": "LT4",
-      "SWORD": "LT3"
+      "SWORD": "LT3",
+      "NETHPOT": "LT3"
     },
     "tester": null,
     "staff": null
@@ -19408,7 +19418,7 @@
     "staff": null
   },
   "1440178637054672956": {
-    "nick": "gossinery",
+    "nick": "illovenothing",
     "region": "EU",
     "tiers": {
       "UHC": {
@@ -22694,7 +22704,7 @@
       "modalidades": [
         "NETHPOT"
       ],
-      "tests": 327
+      "tests": 329
     },
     "staff": null
   },
@@ -28908,7 +28918,7 @@
     "staff": null
   },
   "1188919173720580156": {
-    "nick": "__cieciorka",
+    "nick": "Z4pomni3nie_",
     "region": "EU",
     "tiers": {},
     "verificado": true,
@@ -29961,11 +29971,18 @@
   "1518674444459970763": {
     "nick": "NcTz_",
     "region": "AS",
-    "tiers": {},
+    "tiers": {
+      "NETHPOT": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-05T13:50:43.353517+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "3ccb1e1a-6240-4350-a6cf-4d91368d3dec",
-    "peaks": {},
+    "peaks": {
+      "NETHPOT": "HT5"
+    },
     "tester": null,
     "staff": null
   },
