@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796519365151,
-    "lastUpdateHuman": "2026-12-06 01:09:25 UTC",
+    "lastUpdate": 1796546940651,
+    "lastUpdateHuman": "2026-12-06 08:49:00 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -3554,7 +3554,7 @@
     "region": "NA"
   },
   "1472310600116731997": {
-    "nick": "LuvIsGone",
+    "nick": "Sizis",
     "modes": {},
     "region": "NA"
   },
@@ -15221,7 +15221,7 @@
     "region": "EU"
   },
   "1567751085165248532": {
-    "nick": "natgoat_",
+    "nick": "Natsukiiii_",
     "modes": {
       "sword": [
         {
@@ -16953,7 +16953,7 @@
     "region": "NA/SA"
   },
   "1414222989867880503": {
-    "nick": "ImyInk4",
+    "nick": "PanteraBby",
     "modes": {},
     "region": "EU"
   },
@@ -18510,6 +18510,12 @@
           "tier": "LT3",
           "at": 1796257013039
         }
+      ],
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1796523775637
+        }
       ]
     },
     "region": "SA"
@@ -19168,7 +19174,7 @@
     "region": "SA"
   },
   "1380164184310026394": {
-    "nick": "mini_wifi",
+    "nick": "MiniSixSeven",
     "modes": {
       "crystal": [
         {
@@ -19231,7 +19237,7 @@
     "region": "SA"
   },
   "1231381667726491742": {
-    "nick": "umisinq",
+    "nick": "m4ttzv",
     "modes": {
       "nethpot": [
         {
