@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796499136425,
-    "lastUpdateHuman": "2026-12-05 19:32:16 UTC",
+    "lastUpdate": 1796519365151,
+    "lastUpdateHuman": "2026-12-06 01:09:25 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -2322,6 +2322,10 @@
         {
           "tier": "LT4",
           "at": 1793731572806
+        },
+        {
+          "tier": "HT4",
+          "at": 1796501390669
         }
       ],
       "smp": [
@@ -8856,7 +8860,7 @@
     "region": "EU"
   },
   "1478057496185929871": {
-    "nick": "Snipew",
+    "nick": "_wrty",
     "modes": {
       "sword": [
         {
@@ -14026,6 +14030,10 @@
         {
           "tier": "LT4",
           "at": 1795708161980
+        },
+        {
+          "tier": "HT4",
+          "at": 1796507482809
         }
       ]
     },
@@ -15255,7 +15263,7 @@
     "region": "NA"
   },
   "1568016019937697813": {
-    "nick": "incxrrectly",
+    "nick": "emberlynnxs",
     "modes": {},
     "region": "NA"
   },
@@ -18768,7 +18776,14 @@
   },
   "1384022680713302067": {
     "nick": "EgoMilo47",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1796504072713
+        }
+      ]
+    },
     "region": "NA/SA"
   },
   "1451044288308969540": {
@@ -19473,5 +19488,69 @@
     "nick": "EllernatePVP",
     "modes": {},
     "region": "NA/SA"
+  },
+  "845940435264077825": {
+    "nick": "adrinlos",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1796505712675
+        }
+      ]
+    },
+    "region": "NA/EU"
+  },
+  "1563931242301362199": {
+    "nick": "Fettyx",
+    "modes": {},
+    "region": "SA"
+  },
+  "1392608106898526390": {
+    "nick": "Int0xicado",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1796501709532
+        }
+      ]
+    },
+    "region": "NA/SA"
+  },
+  "1410556383643832321": {
+    "nick": "VoidByMathis",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT5",
+          "at": 1796504787885
+        }
+      ]
+    },
+    "region": "EU"
+  },
+  "1159163751560384512": {
+    "nick": "IlyCrystal",
+    "modes": {},
+    "region": "SA"
+  },
+  "1454942532340551916": {
+    "nick": "Emer123",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1796502608955
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1796514656638
+        }
+      ]
+    },
+    "region": "SA"
   }
 }
