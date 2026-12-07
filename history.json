@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796617907806,
-    "lastUpdateHuman": "2026-12-07 04:31:47 UTC",
+    "lastUpdate": 1796659430664,
+    "lastUpdateHuman": "2026-12-07 16:03:50 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -7905,7 +7905,7 @@
     "region": "NA"
   },
   "1454561403493941358": {
-    "nick": "lovebility",
+    "nick": "CheatingOnly",
     "modes": {
       "crystal": [
         {
@@ -12958,6 +12958,12 @@
         {
           "tier": "HT5",
           "at": 1792899652947
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796655672698
         }
       ]
     },
@@ -19764,7 +19770,14 @@
   },
   "1261255952342978600": {
     "nick": "vqmppzz",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796652002136
+        }
+      ]
+    },
     "region": "EU"
   },
   "1381376868590293124": {
@@ -19832,5 +19845,29 @@
     "nick": "vicentevro",
     "modes": {},
     "region": "NA/SA"
+  },
+  "1244031406871547915": {
+    "nick": "Kuzureru",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT5",
+          "at": 1796651334912
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1052102883329449994": {
+    "nick": "3Leyva",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796657002009
+        }
+      ]
+    },
+    "region": "NA"
   }
 }

@@ -3920,7 +3920,7 @@
     "staff": null
   },
   "1454561403493941358": {
-    "nick": "lovebility",
+    "nick": "CheatingOnly",
     "region": "EU",
     "tiers": {
       "CRYSTAL": {
@@ -7064,7 +7064,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 24
+      "tests": 25
     },
     "staff": null
   },
@@ -12805,7 +12805,12 @@
   "1491702608052748310": {
     "nick": "savitar2m",
     "region": "NA/SA",
-    "tiers": {},
+    "tiers": {
+      "NETHPOT": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-07T06:51:56.043797+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "350159f0-2bc8-4588-b26e-a384c17e1d0e",
@@ -14909,6 +14914,24 @@
     "uuid": "d56c8487-f336-4a2f-8bb7-5704b7e9b02f",
     "peaks": {
       "SWORD": "LT4"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1244031406871547915": {
+    "nick": "Kuzureru",
+    "region": "SA",
+    "tiers": {
+      "NETHPOT": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-07T13:48:54.912404+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "3724b3f3-e0fc-4da4-ba44-4017fa12a401",
+    "peaks": {
+      "NETHPOT": "LT5"
     },
     "tester": null,
     "staff": null
@@ -20315,13 +20338,7 @@
       "AXE": "HT5",
       "SWORD": "LT3"
     },
-    "tester": {
-      "rango": "Trial Tester",
-      "modalidades": [
-        "SWORD"
-      ],
-      "tests": 14
-    },
+    "tester": null,
     "staff": null
   },
   "905112874903552021": {
@@ -20980,6 +20997,24 @@
     "cuenta": "premium",
     "uuid": "720d7877-53ac-43a7-a207-d918d8c69bba",
     "peaks": {},
+    "tester": null,
+    "staff": null
+  },
+  "1052102883329449994": {
+    "nick": "3Leyva",
+    "region": "NA",
+    "tiers": {
+      "NETHPOT": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-07T15:23:22.009259+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "acf4ad44-332b-464b-855a-06167b323cf9",
+    "peaks": {
+      "NETHPOT": "HT4"
+    },
     "tester": null,
     "staff": null
   },
@@ -23072,7 +23107,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 377
+      "tests": 383
     },
     "staff": null
   },
@@ -27984,6 +28019,10 @@
       "NETHPOT": {
         "tier": "HT4",
         "obtained_at": "2026-12-06T21:32:46.951990+00:00"
+      },
+      "DIAMOND POT": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-07T13:06:22.505953+00:00"
       }
     },
     "verificado": true,
@@ -27991,7 +28030,8 @@
     "uuid": "67b5ffee-dcff-464c-a626-f3b2927f614a",
     "peaks": {
       "NETHPOT": "HT4",
-      "CRYSTAL": "LT5"
+      "CRYSTAL": "LT5",
+      "DIAMOND POT": "LT4"
     },
     "tester": null,
     "staff": null
@@ -28759,11 +28799,18 @@
   "1261255952342978600": {
     "nick": "vqmppzz",
     "region": "EU",
-    "tiers": {},
+    "tiers": {
+      "NETHPOT": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-07T14:00:02.136184+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "7a6dd015-6357-4ce4-9c48-2c14ae55f0a9",
-    "peaks": {},
+    "peaks": {
+      "NETHPOT": "HT4"
+    },
     "tester": null,
     "staff": null
   },
@@ -31890,6 +31937,10 @@
       "NETHPOT": {
         "tier": "HT5",
         "obtained_at": "2026-12-02T15:41:17.280481+00:00"
+      },
+      "DIAMOND POT": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-07T14:20:57.699382+00:00"
       }
     },
     "verificado": true,
@@ -31897,7 +31948,8 @@
     "uuid": "2348d4bc-4742-4ebf-8340-b434d2a5d653",
     "peaks": {
       "CRYSTAL": "HT4",
-      "NETHPOT": "HT5"
+      "NETHPOT": "HT5",
+      "DIAMOND POT": "HT4"
     },
     "tester": null,
     "staff": null
@@ -32063,13 +32115,18 @@
       "CRYSTAL": {
         "tier": "HT5",
         "obtained_at": "2026-10-25T03:40:52.947960+00:00"
+      },
+      "NETHPOT": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-07T15:01:12.698437+00:00"
       }
     },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "331c31e2-6449-4b49-895d-eb75a9cd5bf3",
     "peaks": {
-      "CRYSTAL": "HT5"
+      "CRYSTAL": "HT5",
+      "NETHPOT": "HT4"
     },
     "tester": null,
     "staff": null
