@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796705828968,
-    "lastUpdateHuman": "2026-12-08 04:57:08 UTC",
+    "lastUpdate": 1796746451912,
+    "lastUpdateHuman": "2026-12-08 16:14:11 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -3884,6 +3884,10 @@
         {
           "tier": "LT4",
           "at": 1795708906098
+        },
+        {
+          "tier": "HT4",
+          "at": 1796738521066
         }
       ]
     },
@@ -8669,7 +8673,7 @@
     "region": "SA"
   },
   "1093545166826127410": {
-    "nick": "Niico67",
+    "nick": "n333333333333",
     "modes": {
       "nethpot": [
         {
@@ -17979,7 +17983,7 @@
     "region": "SA"
   },
   "1379344031288524895": {
-    "nick": "Enziao",
+    "nick": "byy1j7",
     "modes": {
       "nethpot": [
         {
@@ -19777,7 +19781,7 @@
     "region": "SA"
   },
   "1261255952342978600": {
-    "nick": "vqmppzz",
+    "nick": "Tentacility",
     "modes": {
       "nethpot": [
         {
@@ -19930,5 +19934,27 @@
     "nick": "Metalbolt",
     "modes": {},
     "region": "AS"
+  },
+  "1207853069052940350": {
+    "nick": "TeAmoBernardita",
+    "modes": {},
+    "region": "SA"
+  },
+  "1353083851186114713": {
+    "nick": "UnaNocheSinGampi",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1796738845465
+        }
+      ]
+    },
+    "region": "NA/SA"
+  },
+  "1315688018379673620": {
+    "nick": "_whoareyou",
+    "modes": {},
+    "region": "SA"
   }
 }
