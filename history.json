@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796659430664,
-    "lastUpdateHuman": "2026-12-07 16:03:50 UTC",
+    "lastUpdate": 1796705828968,
+    "lastUpdateHuman": "2026-12-08 04:57:08 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1238,7 +1238,7 @@
     "region": "EU"
   },
   "1040006265927110677": {
-    "nick": "ImBillsYTGojo",
+    "nick": "ImBillsGojo",
     "modes": {
       "sword": [
         {
@@ -4219,7 +4219,7 @@
     "region": "SA"
   },
   "820456118413164545": {
-    "nick": "devipll",
+    "nick": "Ilovesilly",
     "modes": {},
     "region": "SA"
   },
@@ -10903,7 +10903,7 @@
     "region": "EU"
   },
   "1297680075323342918": {
-    "nick": "Drogadicciones_",
+    "nick": "iChep_",
     "modes": {},
     "region": "NA"
   },
@@ -11162,7 +11162,7 @@
     "region": "SA"
   },
   "1491684494099484784": {
-    "nick": "AngelicMikibf",
+    "nick": "AngelicEnvi",
     "modes": {
       "sword": [
         {
@@ -13037,7 +13037,7 @@
     "region": "NA"
   },
   "898211218479804416": {
-    "nick": "2Sheemsz_",
+    "nick": "Sheemsz_",
     "modes": {
       "nethpot": [
         {
@@ -13277,6 +13277,10 @@
         {
           "tier": "LT3",
           "at": 1796490840240
+        },
+        {
+          "tier": "LT4",
+          "at": 1796684865647
         }
       ]
     },
@@ -17940,7 +17944,7 @@
     "region": "NA/SA"
   },
   "1517972649332969712": {
-    "nick": "WhereAreMyLove",
+    "nick": "WhoAreMav",
     "modes": {
       "nethpot": [
         {
@@ -18801,6 +18805,10 @@
         {
           "tier": "LT5",
           "at": 1795905033016
+        },
+        {
+          "tier": "HT5",
+          "at": 1796699185486
         }
       ],
       "nethpot": [
@@ -18969,7 +18977,7 @@
     "region": "NA"
   },
   "1337150794268676108": {
-    "nick": "AngelicMikibf",
+    "nick": "AngelicEnvi",
     "modes": {
       "crystal": [
         {
@@ -19793,7 +19801,7 @@
     "region": "NA/SA"
   },
   "751564581171626101": {
-    "nick": "1niwvqee",
+    "nick": "1Clutchq",
     "modes": {
       "nethpot": [
         {
@@ -19811,7 +19819,14 @@
   },
   "756573062622609513": {
     "nick": "Sanic1122",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1796685438526
+        }
+      ]
+    },
     "region": "NA"
   },
   "1495149130950119457": {
@@ -19869,5 +19884,51 @@
       ]
     },
     "region": "NA"
+  },
+  "1046980834554556487": {
+    "nick": "not_SheccidM",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1796696269717
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1414051767989174323": {
+    "nick": "FeminasBikini",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796682533805
+        }
+      ]
+    },
+    "region": "NA/SA"
+  },
+  "1270931276374741139": {
+    "nick": "pk2m",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1796688083106
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1387558029162975263": {
+    "nick": "Swk677",
+    "modes": {},
+    "region": "NA"
+  },
+  "764027382209708052": {
+    "nick": "Metalbolt",
+    "modes": {},
+    "region": "AS"
   }
 }
