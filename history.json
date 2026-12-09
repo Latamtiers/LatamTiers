@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796781154991,
-    "lastUpdateHuman": "2026-12-09 01:52:34 UTC",
+    "lastUpdate": 1796823995866,
+    "lastUpdateHuman": "2026-12-09 13:46:35 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -3868,7 +3868,7 @@
     "region": "SA"
   },
   "1339079380672184372": {
-    "nick": "sqmie",
+    "nick": "AlwaysInClouds",
     "modes": {
       "nethpot": [
         {
@@ -7903,6 +7903,12 @@
           "tier": "LT4",
           "at": 1793687972634
         }
+      ],
+      "crystal": [
+        {
+          "tier": "LT4",
+          "at": 1796783661801
+        }
       ]
     },
     "region": "NA"
@@ -8752,6 +8758,12 @@
         {
           "tier": "HT5",
           "at": 1794193514547
+        }
+      ],
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1796785219624
         }
       ]
     },
@@ -13568,7 +13580,7 @@
     "region": "NA"
   },
   "1480932617871425648": {
-    "nick": "Rat_GodCrit977",
+    "nick": "kvmico",
     "modes": {},
     "region": "SA"
   },
@@ -14502,7 +14514,14 @@
   },
   "1468775798680064152": {
     "nick": "itzAquilesBtw",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT4",
+          "at": 1796785500272
+        }
+      ]
+    },
     "region": "SA"
   },
   "383401069142867978": {
@@ -19481,7 +19500,14 @@
   },
   "1138016406345101382": {
     "nick": "NathanPPro",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1796823475479
+        }
+      ]
+    },
     "region": "EU"
   },
   "1472637972502548570": {
@@ -20163,5 +20189,43 @@
     "nick": "Velvih",
     "modes": {},
     "region": "NA"
+  },
+  "1356389232729526365": {
+    "nick": "iwqqo",
+    "modes": {},
+    "region": "SA"
+  },
+  "1511768551323598980": {
+    "nick": "Axionss",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1796784327266
+        }
+      ],
+      "axe": [
+        {
+          "tier": "HT3",
+          "at": 1796782745398
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1477492933833003090": {
+    "nick": "ImCaua_",
+    "modes": {},
+    "region": "NA"
+  },
+  "1495318545456955552": {
+    "nick": "streetzd",
+    "modes": {},
+    "region": "SA"
+  },
+  "1200045018673590293": {
+    "nick": "Mxrcioq",
+    "modes": {},
+    "region": "EU"
   }
 }
