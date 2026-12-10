@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1796877662809,
-    "lastUpdateHuman": "2026-12-10 04:41:02 UTC",
+    "lastUpdate": 1796933683831,
+    "lastUpdateHuman": "2026-12-10 20:14:43 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -2002,7 +2002,7 @@
     "region": "SA"
   },
   "1500280455520325812": {
-    "nick": "5mentarioss_",
+    "nick": "iKyxzRHT5",
     "modes": {
       "crystal": [
         {
@@ -2293,7 +2293,7 @@
     "region": "SA"
   },
   "1418661295980417177": {
-    "nick": "GordoDown67",
+    "nick": "BigSwools",
     "modes": {},
     "region": "SA"
   },
@@ -3864,7 +3864,7 @@
     "region": "EU"
   },
   "1395873558487371938": {
-    "nick": "iVexq",
+    "nick": "LittleHomiee",
     "modes": {
       "nethpot": [
         {
@@ -7535,7 +7535,7 @@
     "region": "NA"
   },
   "1346278819320823813": {
-    "nick": "Loomixx",
+    "nick": "Pureye",
     "modes": {},
     "region": "NA"
   },
@@ -8267,7 +8267,7 @@
     "region": "SA"
   },
   "930031766566232115": {
-    "nick": "ChampionGuts",
+    "nick": "Glimming",
     "modes": {
       "nethpot": [
         {
@@ -8447,7 +8447,7 @@
     "region": "NA"
   },
   "785174817346420806": {
-    "nick": "6wiings",
+    "nick": "lagostq",
     "modes": {
       "sword": [
         {
@@ -8882,7 +8882,7 @@
     "region": "SA"
   },
   "1219985920045092946": {
-    "nick": "ztelekmacheteado",
+    "nick": "SteleckXpe",
     "modes": {
       "uhc": [
         {
@@ -10657,7 +10657,7 @@
     "region": "NA"
   },
   "1301060870121455662": {
-    "nick": "pvptierlist",
+    "nick": "kylazzkyky",
     "modes": {
       "crystal": [
         {
@@ -17013,7 +17013,7 @@
     "region": "EU"
   },
   "1569529974560395285": {
-    "nick": "ivxnVo",
+    "nick": "qVexn",
     "modes": {
       "sword": [
         {
@@ -20077,7 +20077,7 @@
     "region": "SA"
   },
   "1387558029162975263": {
-    "nick": "Swk677",
+    "nick": "Menorwk",
     "modes": {},
     "region": "NA"
   },
@@ -20397,5 +20397,22 @@
       ]
     },
     "region": "NA"
+  },
+  "1457083692181618871": {
+    "nick": "\\_wyspwasp\\_",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1796918854494
+        }
+      ]
+    },
+    "region": "EU"
+  },
+  "1060049934893731930": {
+    "nick": "Five_is_cool",
+    "modes": {},
+    "region": "EU/AS"
   }
 }

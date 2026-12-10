@@ -106,7 +106,13 @@
     "peaks": {
       "SWORD": "LT3"
     },
-    "tester": null,
+    "tester": {
+      "rango": "Trial Tester",
+      "modalidades": [
+        "SWORD"
+      ],
+      "tests": 26
+    },
     "staff": null
   },
   "1281715108036350100": {
@@ -1194,13 +1200,7 @@
       "MAZO": "HT4",
       "UHC": "LT5"
     },
-    "tester": {
-      "rango": "Trial Tester",
-      "modalidades": [
-        "MAZO"
-      ],
-      "tests": 35
-    },
+    "tester": null,
     "staff": null
   },
   "992076466286252183": {
@@ -2786,7 +2786,7 @@
     "staff": null
   },
   "1387558029162975263": {
-    "nick": "Swk677",
+    "nick": "Menorwk",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -5493,7 +5493,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 424
+      "tests": 428
     },
     "staff": null
   },
@@ -7391,7 +7391,7 @@
     "staff": null
   },
   "1346278819320823813": {
-    "nick": "Loomixx",
+    "nick": "Pureye",
     "region": "NA",
     "tiers": {
       "MAZO": {
@@ -8824,7 +8824,7 @@
     "staff": null
   },
   "930031766566232115": {
-    "nick": "ChampionGuts",
+    "nick": "Glimming",
     "region": "EU",
     "tiers": {
       "UHC": {
@@ -10814,7 +10814,7 @@
     "staff": null
   },
   "1219985920045092946": {
-    "nick": "ztelekmacheteado",
+    "nick": "SteleckXpe",
     "region": "SA",
     "tiers": {
       "SMP": {
@@ -11860,7 +11860,7 @@
     "staff": null
   },
   "1301060870121455662": {
-    "nick": "pvptierlist",
+    "nick": "kylazzkyky",
     "region": "SA",
     "tiers": {},
     "verificado": true,
@@ -12848,7 +12848,7 @@
     "staff": null
   },
   "1395873558487371938": {
-    "nick": "iVexq",
+    "nick": "LittleHomiee",
     "region": "SA",
     "tiers": {
       "NETHPOT": {
@@ -14695,7 +14695,7 @@
     "staff": null
   },
   "1418661295980417177": {
-    "nick": "GordoDown67",
+    "nick": "BigSwools",
     "region": "SA",
     "tiers": {},
     "verificado": true,
@@ -15850,7 +15850,7 @@
     "staff": null
   },
   "1569529974560395285": {
-    "nick": "ivxnVo",
+    "nick": "qVexn",
     "region": "NA",
     "tiers": {
       "SWORD": {
@@ -16086,6 +16086,29 @@
     "uuid": "070c4a81-5ab7-4452-8044-2cdb368e0005",
     "peaks": {
       "NETHPOT": "LT3"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1457083692181618871": {
+    "nick": "\\_wyspwasp\\_",
+    "region": "EU",
+    "tiers": {
+      "NETHPOT": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-10T16:07:34.494546+00:00"
+      },
+      "DIAMOND POT": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-10T16:14:48.320038+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "cracked",
+    "uuid": null,
+    "peaks": {
+      "NETHPOT": "HT5",
+      "DIAMOND POT": "HT5"
     },
     "tester": null,
     "staff": null
@@ -17274,6 +17297,24 @@
     "uuid": null,
     "peaks": {
       "SWORD": "HT5"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1060049934893731930": {
+    "nick": "Five_is_cool",
+    "region": "EU/AS",
+    "tiers": {
+      "DIAMOND POT": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-10T14:44:18.660739+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "599c1668-b50a-49a4-975a-8230df715010",
+    "peaks": {
+      "DIAMOND POT": "LT5"
     },
     "tester": null,
     "staff": null
@@ -19749,14 +19790,7 @@
       "SWORD": "LT3",
       "UHC": "HT5"
     },
-    "tester": {
-      "rango": "Trial Tester",
-      "modalidades": [
-        "NETHPOT",
-        "SWORD"
-      ],
-      "tests": 17
-    },
+    "tester": null,
     "staff": null
   },
   "1258453734271357039": {
@@ -19940,9 +19974,7 @@
       "SWORD": "LT5"
     },
     "tester": null,
-    "staff": {
-      "rango": "Admin"
-    }
+    "staff": null
   },
   "1343146951083823176": {
     "nick": "LeonX1101",
@@ -29375,7 +29407,7 @@
     "staff": null
   },
   "1500280455520325812": {
-    "nick": "5mentarioss_",
+    "nick": "iKyxzRHT5",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -31193,7 +31225,7 @@
     "staff": null
   },
   "785174817346420806": {
-    "nick": "6wiings",
+    "nick": "lagostq",
     "region": "SA",
     "tiers": {
       "SWORD": {
