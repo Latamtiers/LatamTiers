@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797046077553,
-    "lastUpdateHuman": "2026-12-12 03:27:57 UTC",
+    "lastUpdate": 1797101159790,
+    "lastUpdateHuman": "2026-12-12 18:45:59 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1778,7 +1778,7 @@
     "region": "EU"
   },
   "1050466600802852894": {
-    "nick": "Upof",
+    "nick": "upof",
     "modes": {
       "sword": [
         {
@@ -5474,6 +5474,10 @@
         {
           "tier": "LT4",
           "at": 1795656348095
+        },
+        {
+          "tier": "HT4",
+          "at": 1797048022480
         }
       ],
       "sword": [
@@ -7089,7 +7093,7 @@
     "region": "NA"
   },
   "1428863814568509513": {
-    "nick": "SpicyMayo47",
+    "nick": "maliyah72",
     "modes": {
       "sword": [
         {
@@ -7415,6 +7419,10 @@
         {
           "tier": "HT4",
           "at": 1796091940704
+        },
+        {
+          "tier": "LT3",
+          "at": 1797047222381
         }
       ],
       "smp": [
@@ -8067,7 +8075,7 @@
     "region": "SA"
   },
   "1398791710959599646": {
-    "nick": "Humillarte",
+    "nick": "Aho6ado",
     "modes": {
       "nethpot": [
         {
@@ -8167,7 +8175,7 @@
     "region": "EU"
   },
   "1483050801231564812": {
-    "nick": "WarriorEra",
+    "nick": "SaintLucario",
     "modes": {},
     "region": "EU"
   },
@@ -13527,7 +13535,7 @@
     "region": "NA"
   },
   "1182123294925787178": {
-    "nick": "VqlenXnethpot",
+    "nick": "valentinitoxd",
     "modes": {
       "nethpot": [
         {
@@ -15791,7 +15799,7 @@
     "region": "NA"
   },
   "1223827621293592658": {
-    "nick": "Vamperchu",
+    "nick": "ImVamper",
     "modes": {},
     "region": "SA"
   },
@@ -16136,7 +16144,7 @@
     "region": "NA"
   },
   "1511319737928519760": {
-    "nick": "TeAmoIcez",
+    "nick": "alwaysyoursicez",
     "modes": {
       "nethpot": [
         {
@@ -18693,6 +18701,10 @@
         {
           "tier": "LT4",
           "at": 1796452521217
+        },
+        {
+          "tier": "HT4",
+          "at": 1797082214096
         }
       ],
       "axe": [
@@ -19006,6 +19018,12 @@
           "tier": "HT5",
           "at": 1796774771682
         }
+      ],
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1797046320525
+        }
       ]
     },
     "region": "NA"
@@ -19075,6 +19093,18 @@
         {
           "tier": "LT4",
           "at": 1796504072713
+        }
+      ],
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1797046077098
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1797046634867
         }
       ]
     },
@@ -19758,6 +19788,10 @@
         {
           "tier": "LT3",
           "at": 1796426906340
+        },
+        {
+          "tier": "LT4",
+          "at": 1797067429772
         }
       ]
     },
@@ -20702,7 +20736,14 @@
   },
   "790670457891586088": {
     "nick": "xabotw_",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT4",
+          "at": 1797048607344
+        }
+      ]
+    },
     "region": "SA"
   },
   "1400393823330373795": {
@@ -20731,8 +20772,52 @@
           "tier": "LT5",
           "at": 1797031910926
         }
+      ],
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1797047634246
+        }
       ]
     },
     "region": "SA"
+  },
+  "1409459398027509891": {
+    "nick": "PapaJhonsPizza",
+    "modes": {},
+    "region": "NA"
+  },
+  "1423905487887532084": {
+    "nick": "ItzPvP_IV2025",
+    "modes": {},
+    "region": "NA"
+  },
+  "1151676284238315631": {
+    "nick": "thenagoated",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1797048338600
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1797049011088
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1475269106293800960": {
+    "nick": "Justin22",
+    "modes": {},
+    "region": "SA"
+  },
+  "1538983432451792898": {
+    "nick": "diosdelcrystal",
+    "modes": {},
+    "region": "EU"
   }
 }
