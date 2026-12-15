@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797245029917,
-    "lastUpdateHuman": "2026-12-14 10:43:49 UTC",
+    "lastUpdate": 1797321528508,
+    "lastUpdateHuman": "2026-12-15 07:58:48 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -830,12 +830,20 @@
         {
           "tier": "HT3",
           "at": 1789945836900
+        },
+        {
+          "tier": "LT3",
+          "at": 1797252941136
         }
       ],
       "nethpot": [
         {
           "tier": "HT3",
           "at": 1789945836900
+        },
+        {
+          "tier": "LT3",
+          "at": 1797252926141
         }
       ]
     },
@@ -6097,7 +6105,7 @@
     "region": "EU"
   },
   "1437116939716526171": {
-    "nick": "gluesniffer21",
+    "nick": "maggiiii_",
     "modes": {},
     "region": "EU"
   },
@@ -8789,7 +8797,7 @@
     "region": "NA/SA"
   },
   "1453847227746488345": {
-    "nick": "12321EWADASDF2E3",
+    "nick": "Ace676",
     "modes": {},
     "region": "NA"
   },
@@ -10177,7 +10185,14 @@
   },
   "1144877484387610665": {
     "nick": "MochiTG",
-    "modes": {},
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1797311566385
+        }
+      ]
+    },
     "region": "NA"
   },
   "1531823653019320396": {
@@ -11774,6 +11789,10 @@
         {
           "tier": "LT4",
           "at": 1792899652947
+        },
+        {
+          "tier": "HT5",
+          "at": 1797312314412
         }
       ]
     },
@@ -12639,7 +12658,7 @@
     "region": "SA"
   },
   "1527793481848983563": {
-    "nick": "synclavier473",
+    "nick": "iiMegumo",
     "modes": {
       "nethpot": [
         {
@@ -12765,6 +12784,10 @@
         {
           "tier": "HT5",
           "at": 1792899652947
+        },
+        {
+          "tier": "LT4",
+          "at": 1797311007839
         }
       ],
       "nethpot": [
@@ -13327,7 +13350,7 @@
     "region": "SA"
   },
   "905112874903552021": {
-    "nick": "SkibidiNylexito",
+    "nick": "Nylxez",
     "modes": {
       "sword": [
         {
@@ -15797,7 +15820,7 @@
     "region": "EU"
   },
   "1041172011545800785": {
-    "nick": "xornio",
+    "nick": "PublicLogs05681",
     "modes": {},
     "region": "EU"
   },
@@ -17050,7 +17073,7 @@
     "region": "NA"
   },
   "1493036530359472170": {
-    "nick": "SleepyPottatto",
+    "nick": "SereYo_OSerasTu",
     "modes": {
       "nethpot": [
         {
@@ -18085,6 +18108,10 @@
         {
           "tier": "LT5",
           "at": 1795269526688
+        },
+        {
+          "tier": "HT5",
+          "at": 1797288173899
         }
       ]
     },
@@ -18474,7 +18501,7 @@
     "region": "EU"
   },
   "1519442366094639336": {
-    "nick": "Coldtep_",
+    "nick": "Coldtep",
     "modes": {
       "crystal": [
         {
@@ -18616,7 +18643,7 @@
     "region": "EU"
   },
   "839446339665264661": {
-    "nick": "UncleJamaican",
+    "nick": "TbotterJamaican",
     "modes": {
       "crystal": [
         {
@@ -19061,7 +19088,7 @@
     "region": "SA"
   },
   "1359559730296651788": {
-    "nick": "Void_Bound3",
+    "nick": "_Allowin",
     "modes": {
       "nethpot": [
         {
@@ -19631,7 +19658,7 @@
     "region": "NA"
   },
   "1521870300457992393": {
-    "nick": "yMiauZ",
+    "nick": "Hq9l",
     "modes": {},
     "region": "EU"
   },
@@ -19970,7 +19997,7 @@
     "region": "NA/SA"
   },
   "1401332438034157692": {
-    "nick": "Nhtni2",
+    "nick": "iNhtniXD_",
     "modes": {
       "crystal": [
         {
@@ -20012,7 +20039,7 @@
     "region": "NA"
   },
   "1322706962701484092": {
-    "nick": "EllernatePVP",
+    "nick": "Nate2027",
     "modes": {},
     "region": "NA/SA"
   },
@@ -20716,6 +20743,12 @@
           "tier": "HT5",
           "at": 1796918854494
         }
+      ],
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1797269072673
+        }
       ]
     },
     "region": "EU"
@@ -21065,6 +21098,12 @@
           "tier": "HT5",
           "at": 1797201352688
         }
+      ],
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1797312719945
+        }
       ]
     },
     "region": "SA"
@@ -21107,5 +21146,25 @@
       ]
     },
     "region": "SA"
+  },
+  "1570502817096007842": {
+    "nick": "LittleHomiee",
+    "modes": {},
+    "region": "SA"
+  },
+  "1524901874833031179": {
+    "nick": "MendingVilligar",
+    "modes": {},
+    "region": "EU"
+  },
+  "1396493484856316004": {
+    "nick": "ConsoleClientNXe",
+    "modes": {},
+    "region": "SA"
+  },
+  "1254900404215353552": {
+    "nick": "Detonaciones",
+    "modes": {},
+    "region": "NA/SA"
   }
 }
