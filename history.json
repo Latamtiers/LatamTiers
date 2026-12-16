@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797392007107,
-    "lastUpdateHuman": "2026-12-16 03:33:27 UTC",
+    "lastUpdate": 1797432436157,
+    "lastUpdateHuman": "2026-12-16 14:47:16 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -13019,7 +13019,14 @@
   },
   "1494579460362731638": {
     "nick": "ThisReal_Boss",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1797427461015
+        }
+      ]
+    },
     "region": "SA"
   },
   "808092892118908979": {
@@ -15904,7 +15911,7 @@
     "region": "NA"
   },
   "1555500857951395884": {
-    "nick": "Inrevrsble_",
+    "nick": "Insomniqq",
     "modes": {},
     "region": "NA/SA"
   },
@@ -16414,7 +16421,7 @@
     "region": "EU"
   },
   "572791013207310380": {
-    "nick": "_Bartolyo",
+    "nick": "_910collo2",
     "modes": {},
     "region": "NA"
   },
@@ -16935,7 +16942,7 @@
     "region": "EU"
   },
   "1416556027406581760": {
-    "nick": "YoungDKxd",
+    "nick": "TungTungYoung",
     "modes": {},
     "region": "SA"
   },
@@ -17783,6 +17790,10 @@
         {
           "tier": "LT4",
           "at": 1795614893697
+        },
+        {
+          "tier": "HT5",
+          "at": 1797392536923
         }
       ]
     },
@@ -19196,6 +19207,10 @@
         {
           "tier": "HT5",
           "at": 1796699185486
+        },
+        {
+          "tier": "LT5",
+          "at": 1797392181805
         }
       ],
       "nethpot": [
@@ -21351,5 +21366,29 @@
       ]
     },
     "region": "NA/SA"
+  },
+  "1224859229681225758": {
+    "nick": "kat_xd164",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1797430560025
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1505626822426235080": {
+    "nick": "love_gampi_67",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT5",
+          "at": 1797429235345
+        }
+      ]
+    },
+    "region": "SA"
   }
 }
