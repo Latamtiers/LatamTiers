@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797459830252,
-    "lastUpdateHuman": "2026-12-16 22:23:50 UTC",
+    "lastUpdate": 1797475009582,
+    "lastUpdateHuman": "2026-12-17 02:36:49 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -540,6 +540,10 @@
         {
           "tier": "LT4",
           "at": 1795141791518
+        },
+        {
+          "tier": "LT3",
+          "at": 1797463487739
         }
       ],
       "uhc": [
@@ -3272,6 +3276,10 @@
         {
           "tier": "LT3",
           "at": 1797126394212
+        },
+        {
+          "tier": "HT4",
+          "at": 1797470971414
         }
       ],
       "sword": [
@@ -6326,6 +6334,10 @@
         {
           "tier": "LT4",
           "at": 1795287505373
+        },
+        {
+          "tier": "HT5",
+          "at": 1797469372645
         }
       ],
       "uhc": [
@@ -6338,6 +6350,10 @@
         {
           "tier": "LT3",
           "at": 1794883711823
+        },
+        {
+          "tier": "HT4",
+          "at": 1797467337539
         }
       ],
       "nethpot": [
@@ -8275,7 +8291,7 @@
     "region": "NA"
   },
   "993730848643887175": {
-    "nick": "undelirio",
+    "nick": "fadingpetals",
     "modes": {
       "nethpot": [
         {
@@ -8948,6 +8964,10 @@
         {
           "tier": "HT4",
           "at": 1794190439601
+        },
+        {
+          "tier": "LT3",
+          "at": 1797471631650
         }
       ],
       "nethpot": [
@@ -14073,7 +14093,7 @@
     "region": "NA"
   },
   "1544847223991435326": {
-    "nick": "ParkerGameBrains",
+    "nick": "tsunatunaa",
     "modes": {},
     "region": "SA"
   },
@@ -14217,6 +14237,10 @@
         {
           "tier": "LT4",
           "at": 1795739331432
+        },
+        {
+          "tier": "HT5",
+          "at": 1797466475960
         }
       ],
       "nethpot": [
@@ -14704,6 +14728,12 @@
         {
           "tier": "LT4",
           "at": 1796563230461
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1797468492706
         }
       ]
     },
@@ -17326,7 +17356,14 @@
   },
   "1500686199889854475": {
     "nick": "AlwaysSophystiq",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT3",
+          "at": 1797462140960
+        }
+      ]
+    },
     "region": "SA"
   },
   "1423627045384224779": {
@@ -17783,7 +17820,7 @@
     "region": "EU"
   },
   "1269068328232681587": {
-    "nick": "PlanetTheCatgirl",
+    "nick": "HT3ForPlanet",
     "modes": {
       "sword": [
         {
@@ -20503,6 +20540,10 @@
         {
           "tier": "LT4",
           "at": 1796738845465
+        },
+        {
+          "tier": "HT4",
+          "at": 1797461803502
         }
       ]
     },
@@ -21267,7 +21308,7 @@
     "region": "NA/SA"
   },
   "1260339466158084096": {
-    "nick": "sockeddd",
+    "nick": "KittyJosh",
     "modes": {
       "sword": [
         {
@@ -21298,6 +21339,18 @@
           "tier": "LT3",
           "at": 1797454080062
         }
+      ],
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1797464223446
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "HT4",
+          "at": 1797460610668
+        }
       ]
     },
     "region": "NA"
@@ -21314,6 +21367,12 @@
         {
           "tier": "HT4",
           "at": 1797379074671
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1797465369691
         }
       ]
     },
@@ -21349,7 +21408,7 @@
     "region": "NA"
   },
   "1480654417995763898": {
-    "nick": "SkiedsDefender_",
+    "nick": "KittyD3ad",
     "modes": {
       "sword": [
         {
@@ -21484,5 +21543,68 @@
       ]
     },
     "region": "NA/SA"
+  },
+  "1297318726269403238": {
+    "nick": "Sebas_p1",
+    "modes": {},
+    "region": "NA"
+  },
+  "1257937045947420773": {
+    "nick": "ShigenikanOnKeta",
+    "modes": {},
+    "region": "SA"
+  },
+  "862057084350496798": {
+    "nick": "Dante123_xD",
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1797465919814
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1174431566517248080": {
+    "nick": "AlwaysAndresitow",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT3",
+          "at": 1797468709147
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1579230205187465237": {
+    "nick": "TagusEr0me",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1797468779817
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "581960992104382489": {
+    "nick": "Kardyi",
+    "modes": {},
+    "region": "NA/SA"
+  },
+  "1562005001516228611": {
+    "nick": "3Trayecto",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1797471247261
+        }
+      ]
+    },
+    "region": "SA"
   }
 }
