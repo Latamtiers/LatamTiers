@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797537121737,
-    "lastUpdateHuman": "2026-12-17 19:52:01 UTC",
+    "lastUpdate": 1797549016246,
+    "lastUpdateHuman": "2026-12-17 23:10:16 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1785,7 +1785,7 @@
     "region": "NA"
   },
   "1052257278646046750": {
-    "nick": "xpoqc",
+    "nick": "TungTungTungBelt",
     "modes": {},
     "region": "EU"
   },
@@ -3112,7 +3112,7 @@
     "region": "SA"
   },
   "1439777312903266315": {
-    "nick": "BestEcuador",
+    "nick": "Cloudqz_",
     "modes": {
       "crystal": [
         {
@@ -3242,6 +3242,10 @@
         {
           "tier": "LT5",
           "at": 1796853546144
+        },
+        {
+          "tier": "HT5",
+          "at": 1797543691789
         }
       ]
     },
@@ -9328,7 +9332,7 @@
     "region": "EU"
   },
   "579387692199182462": {
-    "nick": "fwvl",
+    "nick": "SpearLunger",
     "modes": {},
     "region": "NA"
   },
@@ -10052,7 +10056,14 @@
   },
   "1289251146589933602": {
     "nick": "PEsiros",
-    "modes": {},
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1797544856625
+        }
+      ]
+    },
     "region": "SA"
   },
   "1483162855078363329": {
@@ -15123,6 +15134,10 @@
         {
           "tier": "LT4",
           "at": 1795841962908
+        },
+        {
+          "tier": "HT5",
+          "at": 1797537728993
         }
       ]
     },
@@ -18746,6 +18761,10 @@
         {
           "tier": "HT4",
           "at": 1795884339691
+        },
+        {
+          "tier": "LT4",
+          "at": 1797537358781
         }
       ],
       "nethpot": [
@@ -18869,6 +18888,12 @@
         {
           "tier": "HT5",
           "at": 1796779794661
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1797544447160
         }
       ]
     },
@@ -20764,7 +20789,7 @@
     "region": "SA"
   },
   "1200045018673590293": {
-    "nick": "Mxrcioq",
+    "nick": "Marcioqq",
     "modes": {},
     "region": "EU"
   },
@@ -21348,6 +21373,12 @@
         {
           "tier": "LT3",
           "at": 1797382503800
+        }
+      ],
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1797545776680
         }
       ]
     },
