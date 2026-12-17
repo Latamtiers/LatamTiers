@@ -2316,7 +2316,7 @@
     "staff": null
   },
   "742535993403637950": {
-    "nick": "RenPyy",
+    "nick": "Renpy66",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -3168,6 +3168,10 @@
         "tier": "LT3",
         "obtained_at": "2026-12-01T20:44:05.878334+00:00"
       },
+      "MAZO": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-17T03:13:39.918407+00:00"
+      },
       "NETHPOT": {
         "tier": "LT4",
         "obtained_at": "2026-12-10T23:13:23.237656+00:00"
@@ -3178,7 +3182,8 @@
     "uuid": null,
     "peaks": {
       "CRYSTAL": "LT3",
-      "NETHPOT": "LT4"
+      "NETHPOT": "LT4",
+      "MAZO": "HT5"
     },
     "tester": null,
     "staff": null
@@ -17388,7 +17393,7 @@
     "staff": null
   },
   "1462525900431167703": {
-    "nick": "WhoisDani_",
+    "nick": "MowDanii",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -17765,7 +17770,7 @@
       "modalidades": [
         "NETHPOT"
       ],
-      "tests": 19
+      "tests": 20
     },
     "staff": null
   },
@@ -18672,6 +18677,10 @@
         "tier": "LT3",
         "obtained_at": "2026-12-16T23:37:03.446105+00:00"
       },
+      "MAZO": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-17T03:03:56.036916+00:00"
+      },
       "NETHPOT": {
         "tier": "HT4",
         "obtained_at": "2026-12-16T22:36:50.668631+00:00"
@@ -18688,7 +18697,8 @@
       "CRYSTAL": "LT3",
       "NETHPOT": "HT4",
       "DIAMOND POT": "LT3",
-      "SWORD": "LT3"
+      "SWORD": "LT3",
+      "MAZO": "LT3"
     },
     "tester": null,
     "staff": null
@@ -18869,7 +18879,7 @@
     "staff": null
   },
   "1050810800610222122": {
-    "nick": "Foumen",
+    "nick": "ecunem",
     "region": "NA",
     "tiers": {
       "SWORD": {
@@ -20720,7 +20730,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 45
+      "tests": 48
     },
     "staff": null
   },
@@ -33177,6 +33187,10 @@
     "nick": "Cotrinusx7812Dim",
     "region": "NA",
     "tiers": {
+      "MAZO": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-17T02:41:57.951591+00:00"
+      },
       "DIAMOND POT": {
         "tier": "LT4",
         "obtained_at": "2026-12-16T23:10:48.247387+00:00"
@@ -33186,7 +33200,8 @@
     "cuenta": "premium",
     "uuid": "49e0def3-9945-4dca-b01e-8f673497533e",
     "peaks": {
-      "DIAMOND POT": "LT4"
+      "DIAMOND POT": "LT4",
+      "MAZO": "LT4"
     },
     "tester": null,
     "staff": null
