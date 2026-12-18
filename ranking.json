@@ -3307,7 +3307,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 555
+      "tests": 556
     },
     "staff": {
       "rango": "Discord Mod"
@@ -7365,7 +7365,7 @@
     "staff": null
   },
   "1430277033707049071": {
-    "nick": "Pl4yboimen",
+    "nick": "lilswag21sv",
     "region": "NA",
     "tiers": {
       "SWORD": {
@@ -8551,7 +8551,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 29
+      "tests": 30
     },
     "staff": null
   },
@@ -12547,7 +12547,7 @@
     "staff": null
   },
   "1002733444201205822": {
-    "nick": "xThorm_",
+    "nick": "xThorm_xd",
     "region": "SA",
     "tiers": {},
     "verificado": true,
@@ -16387,7 +16387,7 @@
     "staff": null
   },
   "1546517956010184817": {
-    "nick": "itakeskus67",
+    "nick": "e9yw",
     "region": "EU",
     "tiers": {
       "NETHPOT": {
@@ -18930,28 +18930,7 @@
   "1021609727953752074": {
     "nick": "kjkjkjkjasdasdas",
     "region": "SA",
-    "tiers": {
-      "SMP": {
-        "tier": "HT4",
-        "obtained_at": "2026-11-09T01:00:31.733853+00:00"
-      },
-      "CRYSTAL": {
-        "tier": "HT5",
-        "obtained_at": "2026-12-17T21:41:31.789969+00:00"
-      },
-      "SWORD": {
-        "tier": "HT3",
-        "obtained_at": "2026-12-02T02:48:47.672227+00:00"
-      },
-      "NETHPOT": {
-        "tier": "LT3",
-        "obtained_at": "2026-11-09T23:53:01.671456+00:00"
-      },
-      "DIAMOND POT": {
-        "tier": "LT3",
-        "obtained_at": "2026-11-04T17:03:17.905859+00:00"
-      }
-    },
+    "tiers": {},
     "verificado": true,
     "cuenta": "premium",
     "uuid": "2e552609-c61b-4e90-9c1f-a48b5a53cdf7",
@@ -28473,6 +28452,10 @@
       "SWORD": {
         "tier": "HT5",
         "obtained_at": "2026-11-19T02:48:48.363577+00:00"
+      },
+      "DIAMOND POT": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-18T22:54:17.762653+00:00"
       }
     },
     "verificado": true,
@@ -28480,7 +28463,8 @@
     "uuid": "fdc040af-0054-42ec-b64d-d604285fa902",
     "peaks": {
       "SWORD": "LT4",
-      "UHC": "LT5"
+      "UHC": "LT5",
+      "DIAMOND POT": "HT5"
     },
     "tester": null,
     "staff": null
