@@ -3307,7 +3307,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 554
+      "tests": 555
     },
     "staff": {
       "rango": "Discord Mod"
@@ -6338,6 +6338,17 @@
     "tester": null,
     "staff": null
   },
+  "1233822007821467769": {
+    "nick": "arrip18",
+    "region": "NA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "cracked",
+    "uuid": null,
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
   "1551564918648606771": {
     "nick": "eomiiii",
     "region": "AS",
@@ -8553,7 +8564,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 28
+      "tests": 29
     },
     "staff": null
   },
@@ -22446,6 +22457,17 @@
     "tester": null,
     "staff": null
   },
+  "1542683541782134897": {
+    "nick": "PhilXJoshuae",
+    "region": "AS",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "7e26e897-0341-4d28-9798-161b66f52609",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
   "1309368962437484678": {
     "nick": "DecensyDefied",
     "region": "NA",
@@ -27010,7 +27032,7 @@
       "modalidades": [
         "AXE"
       ],
-      "tests": 70
+      "tests": 71
     },
     "staff": null
   },
@@ -31164,13 +31186,18 @@
       "CRYSTAL": {
         "tier": "LT3",
         "obtained_at": "2026-12-16T20:42:49.708756+00:00"
+      },
+      "NETHPOT": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-17T23:33:23.139799+00:00"
       }
     },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "98fcf79a-5487-4d45-a1a1-94a21f66fe55",
     "peaks": {
-      "CRYSTAL": "LT3"
+      "CRYSTAL": "LT3",
+      "NETHPOT": "LT4"
     },
     "tester": {
       "rango": "Trial Tester",

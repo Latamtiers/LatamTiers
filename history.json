@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797549016246,
-    "lastUpdateHuman": "2026-12-17 23:10:16 UTC",
+    "lastUpdate": 1797560175624,
+    "lastUpdateHuman": "2026-12-18 02:16:15 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -21540,6 +21540,12 @@
           "tier": "LT3",
           "at": 1797453769708
         }
+      ],
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1797550403139
+        }
       ]
     },
     "region": "SA"
@@ -21664,5 +21670,15 @@
     "nick": "Its_Ziqx",
     "modes": {},
     "region": "NA/SA"
+  },
+  "1233822007821467769": {
+    "nick": "arrip18",
+    "modes": {},
+    "region": "NA"
+  },
+  "1542683541782134897": {
+    "nick": "PhilXJoshuae",
+    "modes": {},
+    "region": "AS"
   }
 }
