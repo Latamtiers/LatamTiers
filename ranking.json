@@ -18962,14 +18962,7 @@
       "SMP": "HT4",
       "CRYSTAL": "HT5"
     },
-    "tester": {
-      "rango": "Trial Tester",
-      "modalidades": [
-        "SWORD",
-        "DIAMOND POT"
-      ],
-      "tests": 22
-    },
+    "tester": null,
     "staff": null
   },
   "1262814671870627977": {
