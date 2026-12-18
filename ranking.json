@@ -1113,7 +1113,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 244
+      "tests": 246
     },
     "staff": {
       "rango": "Discord Mod"
@@ -7423,20 +7423,7 @@
   "1464737504291983586": {
     "nick": "TheValenMC",
     "region": "SA",
-    "tiers": {
-      "UHC": {
-        "tier": "HT5",
-        "obtained_at": "2026-11-02T17:17:22.957463+00:00"
-      },
-      "SWORD": {
-        "tier": "HT5",
-        "obtained_at": "2026-10-28T22:43:56.548290+00:00"
-      },
-      "NETHPOT": {
-        "tier": "HT5",
-        "obtained_at": "2026-10-28T19:25:23.973358+00:00"
-      }
-    },
+    "tiers": {},
     "verificado": true,
     "cuenta": "premium",
     "uuid": "d91b712f-e258-4e75-bd4a-be4c2f5de0ef",
@@ -8675,7 +8662,7 @@
     "staff": null
   },
   "1485405709787992124": {
-    "nick": "ycating",
+    "nick": "honrascatlover",
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
@@ -15479,6 +15466,24 @@
     "tester": null,
     "staff": null
   },
+  "1531502575663452192": {
+    "nick": "Nausearex",
+    "region": "NA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-18T02:37:15.193161+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "592b60f1-f743-41b0-99d3-e90b7c19a8e6",
+    "peaks": {
+      "CRYSTAL": "HT4"
+    },
+    "tester": null,
+    "staff": null
+  },
   "1503504543164403942": {
     "nick": "HT1Larpers",
     "region": "EU",
@@ -15924,7 +15929,7 @@
     "staff": null
   },
   "1326275515732197378": {
-    "nick": "qhwfe",
+    "nick": "alwayyss_",
     "region": "SA",
     "tiers": {
       "NETHPOT": {
@@ -21391,7 +21396,7 @@
     "staff": null
   },
   "1412781608058093581": {
-    "nick": "ItzMiglz",
+    "nick": "mwldz",
     "region": "NA/SA",
     "tiers": {
       "NETHPOT": {
@@ -22460,11 +22465,18 @@
   "1542683541782134897": {
     "nick": "PhilXJoshuae",
     "region": "AS",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-18T02:29:01.414641+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "7e26e897-0341-4d28-9798-161b66f52609",
-    "peaks": {},
+    "peaks": {
+      "CRYSTAL": "LT3"
+    },
     "tester": null,
     "staff": null
   },
