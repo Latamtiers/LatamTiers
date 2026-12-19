@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797687395737,
-    "lastUpdateHuman": "2026-12-19 13:36:35 UTC",
+    "lastUpdate": 1797702742865,
+    "lastUpdateHuman": "2026-12-19 17:52:22 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -20630,6 +20630,10 @@
         {
           "tier": "HT4",
           "at": 1796774768044
+        },
+        {
+          "tier": "LT4",
+          "at": 1797689180455
         }
       ]
     },
@@ -21778,5 +21782,27 @@
       ]
     },
     "region": "AS"
+  },
+  "820426695944699964": {
+    "nick": "FreestyleAK47",
+    "modes": {},
+    "region": "EU"
+  },
+  "1398033221081370634": {
+    "nick": "BLACK_BunnyYT",
+    "modes": {},
+    "region": "EU"
+  },
+  "862851174729383977": {
+    "nick": "Playv12x12",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1797690557024
+        }
+      ]
+    },
+    "region": "SA"
   }
 }
