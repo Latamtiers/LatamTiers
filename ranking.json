@@ -7111,7 +7111,7 @@
         "SWORD",
         "MAZO"
       ],
-      "tests": 100
+      "tests": 101
     },
     "staff": null
   },
@@ -7193,7 +7193,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 31
+      "tests": 32
     },
     "staff": null
   },
@@ -12771,15 +12771,15 @@
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "HT4",
-        "obtained_at": "2026-12-01T01:47:18.361082+00:00"
+        "tier": "LT3",
+        "obtained_at": "2026-12-19T19:05:13.966803+00:00"
       }
     },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "cea3825c-8f8b-4d45-b1c0-27dcda52cf6c",
     "peaks": {
-      "CRYSTAL": "HT4"
+      "CRYSTAL": "LT3"
     },
     "tester": null,
     "staff": null
@@ -24595,19 +24595,6 @@
     "tester": null,
     "staff": null
   },
-  "1141815380994707549": {
-    "nick": null,
-    "region": null,
-    "tiers": {},
-    "verificado": false,
-    "cuenta": null,
-    "uuid": null,
-    "peaks": {},
-    "tester": null,
-    "staff": {
-      "rango": "ScreenShare"
-    }
-  },
   "1448520823781458061": {
     "nick": "zrrxtt",
     "region": "SA",
@@ -29782,7 +29769,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 49
+      "tests": 50
     },
     "staff": null
   },

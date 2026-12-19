@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797702742865,
-    "lastUpdateHuman": "2026-12-19 17:52:22 UTC",
+    "lastUpdate": 1797712620894,
+    "lastUpdateHuman": "2026-12-19 20:37:00 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -19708,6 +19708,10 @@
         {
           "tier": "HT4",
           "at": 1796089638361
+        },
+        {
+          "tier": "LT3",
+          "at": 1797707113966
         }
       ]
     },
