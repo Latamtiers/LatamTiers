@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797645660439,
-    "lastUpdateHuman": "2026-12-19 02:01:00 UTC",
+    "lastUpdate": 1797666204574,
+    "lastUpdateHuman": "2026-12-19 07:43:24 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -714,6 +714,10 @@
         {
           "tier": "HT4",
           "at": 1789936864474
+        },
+        {
+          "tier": "LT3",
+          "at": 1797660492834
         }
       ],
       "crystal": [
@@ -9911,7 +9915,7 @@
     "region": "NA"
   },
   "1003165021947306056": {
-    "nick": "astragfulla",
+    "nick": "cadtousd",
     "modes": {
       "crystal": [
         {
@@ -15291,7 +15295,7 @@
     "region": "SA"
   },
   "1468414565724459302": {
-    "nick": "_zMarzvalx",
+    "nick": "Youzcval",
     "modes": {
       "nethpot": [
         {
@@ -16035,7 +16039,7 @@
     "region": "EU"
   },
   "1442128750857945088": {
-    "nick": "KoddyG",
+    "nick": "Michelamy",
     "modes": {
       "crystal": [
         {
@@ -17886,7 +17890,7 @@
     "region": "SA"
   },
   "920260222906421278": {
-    "nick": "RODEX_02",
+    "nick": "Choclitos_",
     "modes": {
       "sword": [
         {
@@ -21719,6 +21723,12 @@
           "tier": "HT4",
           "at": 1797561435193
         }
+      ],
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1797658219116
+        }
       ]
     },
     "region": "NA"
@@ -21739,5 +21749,34 @@
       ]
     },
     "region": "SA"
+  },
+  "1566112359259578398": {
+    "nick": "CurseGOD",
+    "modes": {
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1797659957127
+        }
+      ]
+    },
+    "region": "AS"
+  },
+  "511004349514776577": {
+    "nick": "artilv",
+    "modes": {},
+    "region": "NA"
+  },
+  "874074872274362460": {
+    "nick": "Qaxg",
+    "modes": {
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1797659349001
+        }
+      ]
+    },
+    "region": "AS"
   }
 }
