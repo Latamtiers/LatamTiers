@@ -27594,6 +27594,19 @@
     "tester": null,
     "staff": null
   },
+  "1381998071734468728": {
+    "nick": null,
+    "region": null,
+    "tiers": {},
+    "verificado": false,
+    "cuenta": null,
+    "uuid": null,
+    "peaks": {},
+    "tester": null,
+    "staff": {
+      "rango": "Trial Mod"
+    }
+  },
   "1351133223693975602": {
     "nick": "K3xyz",
     "region": "AS",

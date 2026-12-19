@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797712620894,
-    "lastUpdateHuman": "2026-12-19 20:37:00 UTC",
+    "lastUpdate": 1797722915726,
+    "lastUpdateHuman": "2026-12-19 23:28:35 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -21808,5 +21808,9 @@
       ]
     },
     "region": "SA"
+  },
+  "1381998071734468728": {
+    "nick": null,
+    "modes": {}
   }
 }
