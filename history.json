@@ -1,6 +1,6 @@
 {
   "942878691078312018": {
-    "nick": "kirinqo",
+    "nick": "SuRandu",
     "modes": {
       "axe": [
         {
@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797792058050,
-    "lastUpdateHuman": "2026-12-20 18:40:58 UTC",
+    "lastUpdate": 1797803731362,
+    "lastUpdateHuman": "2026-12-20 21:55:31 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -520,7 +520,7 @@
     "region": "EU"
   },
   "1385351871090262148": {
-    "nick": "TalentoIndio",
+    "nick": "FlyxSlow",
     "modes": {
       "crystal": [
         {
@@ -4016,7 +4016,7 @@
     "region": "SA"
   },
   "716073776713826384": {
-    "nick": "amarse",
+    "nick": "xylomm",
     "modes": {
       "crystal": [
         {
@@ -17149,7 +17149,7 @@
     "region": "SA"
   },
   "869845878612058134": {
-    "nick": "A4raInVeins",
+    "nick": "DROPPER_LT3",
     "modes": {
       "nethpot": [
         {
@@ -21382,7 +21382,7 @@
     "region": "SA"
   },
   "1524901874833031179": {
-    "nick": "MendingVilligar",
+    "nick": "Ausbildungsberuf",
     "modes": {},
     "region": "EU"
   },
@@ -21392,7 +21392,7 @@
     "region": "SA"
   },
   "1254900404215353552": {
-    "nick": "Detonaciones",
+    "nick": "LuxuryG1rl",
     "modes": {
       "nethpot": [
         {
@@ -21838,7 +21838,14 @@
   },
   "837798815473991681": {
     "nick": "Pachiass",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT4",
+          "at": 1797799735884
+        }
+      ]
+    },
     "region": "NA"
   },
   "713826617943916615": {

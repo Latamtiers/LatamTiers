@@ -6927,7 +6927,7 @@
     "staff": null
   },
   "942878691078312018": {
-    "nick": "kirinqo",
+    "nick": "SuRandu",
     "region": "NA",
     "tiers": {
       "UHC": {
@@ -7183,7 +7183,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 32
+      "tests": 33
     },
     "staff": null
   },
@@ -11093,7 +11093,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 3
+      "tests": 4
     },
     "staff": null
   },
@@ -14666,7 +14666,7 @@
     "staff": null
   },
   "1385351871090262148": {
-    "nick": "TalentoIndio",
+    "nick": "FlyxSlow",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -14965,7 +14965,7 @@
     "staff": null
   },
   "1254900404215353552": {
-    "nick": "Detonaciones",
+    "nick": "LuxuryG1rl",
     "region": "NA/SA",
     "tiers": {
       "NETHPOT": {
@@ -25051,11 +25051,18 @@
   "837798815473991681": {
     "nick": "Pachiass",
     "region": "NA",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-20T20:48:55.884776+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "3125d614-9d91-43b5-87ec-d3068b6370ee",
-    "peaks": {},
+    "peaks": {
+      "CRYSTAL": "HT4"
+    },
     "tester": null,
     "staff": null
   },
@@ -25250,7 +25257,7 @@
     "staff": null
   },
   "869845878612058134": {
-    "nick": "A4raInVeins",
+    "nick": "DROPPER_LT3",
     "region": "AS",
     "tiers": {
       "NETHPOT": {
@@ -27184,7 +27191,7 @@
     "staff": null
   },
   "1524901874833031179": {
-    "nick": "MendingVilligar",
+    "nick": "Ausbildungsberuf",
     "region": "EU",
     "tiers": {},
     "verificado": true,
@@ -32728,7 +32735,7 @@
     "staff": null
   },
   "716073776713826384": {
-    "nick": "amarse",
+    "nick": "xylomm",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
