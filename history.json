@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797732665066,
-    "lastUpdateHuman": "2026-12-20 02:11:05 UTC",
+    "lastUpdate": 1797753956173,
+    "lastUpdateHuman": "2026-12-20 08:05:56 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1719,7 +1719,7 @@
     "region": "NA"
   },
   "851685250870280225": {
-    "nick": "Sergio2o94",
+    "nick": "sergiolesp",
     "modes": {
       "nethpot": [
         {
@@ -1783,6 +1783,10 @@
         {
           "tier": "LT5",
           "at": 1795997023754
+        },
+        {
+          "tier": "HT5",
+          "at": 1797735688590
         }
       ]
     },
@@ -1824,7 +1828,7 @@
     "region": "NA"
   },
   "1399555326520590426": {
-    "nick": "septireby97",
+    "nick": "septirelesp",
     "modes": {
       "uhc": [
         {
@@ -7259,7 +7263,7 @@
     "region": "NA"
   },
   "1137828554235707485": {
-    "nick": "PrestigeOnTopEZ",
+    "nick": "7boga",
     "modes": {},
     "region": "NA"
   },
@@ -12120,7 +12124,7 @@
     "region": "SA"
   },
   "915988614977040434": {
-    "nick": "DogaFL",
+    "nick": "_penedeburro",
     "modes": {
       "nethpot": [
         {
@@ -12480,7 +12484,7 @@
     "region": "EU"
   },
   "1534273385058537503": {
-    "nick": "FeminasBikini",
+    "nick": "Khlixz12",
     "modes": {
       "nethpot": [
         {
@@ -17522,7 +17526,7 @@
     "region": "NA"
   },
   "1439150164249022474": {
-    "nick": "Haaaaarpic",
+    "nick": "wasntenough",
     "modes": {},
     "region": "EU"
   },
@@ -19539,6 +19543,12 @@
           "tier": "HT3",
           "at": 1797180952172
         }
+      ],
+      "nethpot": [
+        {
+          "tier": "LT3",
+          "at": 1797744489091
+        }
       ]
     },
     "region": "NA"
@@ -19768,6 +19778,10 @@
         {
           "tier": "LT4",
           "at": 1797120845066
+        },
+        {
+          "tier": "HT4",
+          "at": 1797736395127
         }
       ],
       "uhc": [
@@ -20556,7 +20570,7 @@
     "region": "NA"
   },
   "1414051767989174323": {
-    "nick": "FeminasBikini",
+    "nick": "Khlixz12",
     "modes": {
       "nethpot": [
         {
@@ -21426,6 +21440,10 @@
         {
           "tier": "LT3",
           "at": 1797454080062
+        },
+        {
+          "tier": "HT3",
+          "at": 1797741483413
         }
       ],
       "sword": [
@@ -21812,5 +21830,20 @@
   "1381998071734468728": {
     "nick": null,
     "modes": {}
+  },
+  "1292528844305076224": {
+    "nick": "NombrePiola_",
+    "modes": {},
+    "region": "NA"
+  },
+  "837798815473991681": {
+    "nick": "Pachiass",
+    "modes": {},
+    "region": "NA"
+  },
+  "713826617943916615": {
+    "nick": "aladelindo",
+    "modes": {},
+    "region": "SA"
   }
 }
