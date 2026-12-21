@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797814356520,
-    "lastUpdateHuman": "2026-12-21 00:52:36 UTC",
+    "lastUpdate": 1797834657555,
+    "lastUpdateHuman": "2026-12-21 06:30:57 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1743,6 +1743,10 @@
         {
           "tier": "LT4",
           "at": 1791752979644
+        },
+        {
+          "tier": "HT4",
+          "at": 1797828130946
         }
       ],
       "sword": [
@@ -6029,6 +6033,10 @@
         {
           "tier": "HT5",
           "at": 1793753405712
+        },
+        {
+          "tier": "LT4",
+          "at": 1797822376120
         }
       ],
       "smp": [
@@ -8091,7 +8099,7 @@
     "region": "EU"
   },
   "759155075644915713": {
-    "nick": "BagelConditioner",
+    "nick": "_SOLISS",
     "modes": {
       "uhc": [
         {
@@ -11484,7 +11492,14 @@
   },
   "1020366243364093982": {
     "nick": "anibal1597",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT4",
+          "at": 1797815482825
+        }
+      ]
+    },
     "region": "SA"
   },
   "1502797043226378343": {
@@ -17275,7 +17290,7 @@
     "region": "SA"
   },
   "1130595186850934846": {
-    "nick": "r4uly",
+    "nick": "qRauly",
     "modes": {
       "sword": [
         {
@@ -19675,7 +19690,7 @@
     "region": "NA"
   },
   "1449154590519070801": {
-    "nick": "NyrhoxLightning",
+    "nick": "4Trueno",
     "modes": {
       "nethpot": [
         {
@@ -19792,6 +19807,10 @@
         {
           "tier": "HT5",
           "at": 1796093735385
+        },
+        {
+          "tier": "LT4",
+          "at": 1797828299153
         }
       ],
       "nethpot": [
@@ -20801,7 +20820,7 @@
     "region": "SA"
   },
   "1511768551323598980": {
-    "nick": "Axionss",
+    "nick": "1irn",
     "modes": {
       "crystal": [
         {
@@ -21827,6 +21846,12 @@
           "tier": "LT4",
           "at": 1797690557024
         }
+      ],
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1797814386974
+        }
       ]
     },
     "region": "SA"
@@ -21866,5 +21891,15 @@
     "nick": "sarcvstic",
     "modes": {},
     "region": "NA/SA"
+  },
+  "1116630185555529788": {
+    "nick": "Bruxnn",
+    "modes": {},
+    "region": "AS"
+  },
+  "1429297855759253634": {
+    "nick": "Salt_M0use",
+    "modes": {},
+    "region": "NA"
   }
 }
