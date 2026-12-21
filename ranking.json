@@ -465,6 +465,10 @@
         "tier": "HT5",
         "obtained_at": "2026-12-13T00:18:53.456382+00:00"
       },
+      "MAZO": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-21T00:47:54.009936+00:00"
+      },
       "NETHPOT": {
         "tier": "LT4",
         "obtained_at": "2026-12-13T00:38:23.707063+00:00"
@@ -5931,7 +5935,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 14
+      "tests": 20
     },
     "staff": null
   },
@@ -6101,7 +6105,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 73
+      "tests": 74
     },
     "staff": {
       "rango": "Sr. Mod"
@@ -13297,6 +13301,17 @@
     "tester": null,
     "staff": null
   },
+  "1284295404325703745": {
+    "nick": "sarcvstic",
+    "region": "NA/SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "0a44c2d3-4239-451c-a07d-a23a1af29d1a",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
   "717056535213375571": {
     "nick": "idalil",
     "region": "NA",
@@ -16874,8 +16889,8 @@
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "HT4",
-        "obtained_at": "2026-12-13T20:42:02.107993+00:00"
+        "tier": "LT4",
+        "obtained_at": "2026-12-21T00:46:43.148482+00:00"
       }
     },
     "verificado": true,
@@ -22106,6 +22121,10 @@
     "nick": "Playv12x12",
     "region": "SA",
     "tiers": {
+      "MAZO": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-21T00:35:50.017599+00:00"
+      },
       "NETHPOT": {
         "tier": "LT4",
         "obtained_at": "2026-12-19T14:29:17.024471+00:00"
@@ -22120,7 +22139,8 @@
     "uuid": "dd86d138-21bb-4798-b900-6ce8d4f3c223",
     "peaks": {
       "DIAMOND POT": "HT5",
-      "NETHPOT": "LT4"
+      "NETHPOT": "LT4",
+      "MAZO": "HT4"
     },
     "tester": null,
     "staff": null
@@ -27346,8 +27366,8 @@
     "region": "NA",
     "tiers": {
       "MAZO": {
-        "tier": "HT4",
-        "obtained_at": "2026-12-11T02:14:15.268067+00:00"
+        "tier": "LT4",
+        "obtained_at": "2026-12-21T00:00:05.267281+00:00"
       }
     },
     "verificado": true,

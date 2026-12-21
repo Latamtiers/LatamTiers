@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797803731362,
-    "lastUpdateHuman": "2026-12-20 21:55:31 UTC",
+    "lastUpdate": 1797814356520,
+    "lastUpdateHuman": "2026-12-21 00:52:36 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -11704,6 +11704,10 @@
         {
           "tier": "HT4",
           "at": 1797194522107
+        },
+        {
+          "tier": "LT4",
+          "at": 1797814003148
         }
       ]
     },
@@ -21857,5 +21861,10 @@
     "nick": "ItzHanyYT_",
     "modes": {},
     "region": "EU"
+  },
+  "1284295404325703745": {
+    "nick": "sarcvstic",
+    "modes": {},
+    "region": "NA/SA"
   }
 }
