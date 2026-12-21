@@ -22985,11 +22985,18 @@
   "903127352454823946": {
     "nick": "Doughht",
     "region": "NA/SA",
-    "tiers": {},
+    "tiers": {
+      "MAZO": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-21T17:59:52.753502+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "7a39cadb-c5d5-4dcf-931d-bdcea8fdb9f7",
-    "peaks": {},
+    "peaks": {
+      "MAZO": "LT3"
+    },
     "tester": null,
     "staff": null
   },
@@ -31449,7 +31456,7 @@
     "staff": null
   },
   "1292336108784451666": {
-    "nick": "HitoriBoccchi",
+    "nick": "nexxeyyy",
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
@@ -34608,7 +34615,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 22
+      "tests": 23
     },
     "staff": null
   },
