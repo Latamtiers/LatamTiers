@@ -3306,7 +3306,7 @@
         "NETHPOT",
         "DIAMOND POT"
       ],
-      "tests": 568
+      "tests": 571
     },
     "staff": {
       "rango": "Discord Mod"
@@ -5211,6 +5211,24 @@
     "uuid": "2fa87676-54c5-4b70-a0aa-ddce2929b07d",
     "peaks": {
       "MAZO": "LT4"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "857693610195943444": {
+    "nick": "7Vanguard",
+    "region": "AS",
+    "tiers": {
+      "NETHPOT": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-21T13:28:31.121725+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "02a73ebc-dd31-4bc2-ba6b-4431005f6059",
+    "peaks": {
+      "NETHPOT": "LT3"
     },
     "tester": null,
     "staff": null
@@ -19579,7 +19597,7 @@
       "modalidades": [
         "NETHPOT"
       ],
-      "tests": 14
+      "tests": 15
     },
     "staff": null
   },
@@ -23344,11 +23362,23 @@
   "876992505936236605": {
     "nick": "ptiq",
     "region": "EU",
-    "tiers": {},
+    "tiers": {
+      "NETHPOT": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-21T13:39:23.022691+00:00"
+      },
+      "DIAMOND POT": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-21T13:45:00.035199+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "426ade1f-b344-4465-8831-656080cb95b6",
-    "peaks": {},
+    "peaks": {
+      "NETHPOT": "LT4",
+      "DIAMOND POT": "LT3"
+    },
     "tester": null,
     "staff": null
   },

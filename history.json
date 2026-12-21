@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797834657555,
-    "lastUpdateHuman": "2026-12-21 06:30:57 UTC",
+    "lastUpdate": 1797868890431,
+    "lastUpdateHuman": "2026-12-21 16:01:30 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -18978,7 +18978,14 @@
   },
   "876992505936236605": {
     "nick": "ptiq",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1797860363022
+        }
+      ]
+    },
     "region": "EU"
   },
   "997800424465776702": {
@@ -21901,5 +21908,17 @@
     "nick": "Salt_M0use",
     "modes": {},
     "region": "NA"
+  },
+  "857693610195943444": {
+    "nick": "7Vanguard",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT3",
+          "at": 1797859711121
+        }
+      ]
+    },
+    "region": "AS"
   }
 }
