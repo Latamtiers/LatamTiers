@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797936374335,
-    "lastUpdateHuman": "2026-12-22 10:46:14 UTC",
+    "lastUpdate": 1797961375517,
+    "lastUpdateHuman": "2026-12-22 17:42:55 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -10637,6 +10637,10 @@
         {
           "tier": "HT5",
           "at": 1792899652947
+        },
+        {
+          "tier": "LT4",
+          "at": 1797958362039
         }
       ]
     },
@@ -20223,6 +20227,10 @@
         {
           "tier": "LT4",
           "at": 1796425236361
+        },
+        {
+          "tier": "HT5",
+          "at": 1797956838348
         }
       ]
     },
@@ -21868,7 +21876,14 @@
   },
   "1398033221081370634": {
     "nick": "BLACK_BunnyYT",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1797959035148
+        }
+      ]
+    },
     "region": "EU"
   },
   "862851174729383977": {
@@ -21980,5 +21995,44 @@
       ]
     },
     "region": "NA"
+  },
+  "1364380742611636319": {
+    "nick": "creaper89O1",
+    "modes": {},
+    "region": "NA"
+  },
+  "1494120435611205715": {
+    "nick": "Soyforgotten",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1797958808949
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1295470216909951140": {
+    "nick": "_pr3st1ge",
+    "modes": {},
+    "region": "NA/SA"
+  },
+  "991956436487774250": {
+    "nick": "483_",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1797960387569
+        }
+      ]
+    },
+    "region": "NA/EU"
+  },
+  "1564974788915761307": {
+    "nick": "Spanakopita22",
+    "modes": {},
+    "region": "EU"
   }
 }
