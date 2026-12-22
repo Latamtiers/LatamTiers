@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797910764003,
-    "lastUpdateHuman": "2026-12-22 03:39:24 UTC",
+    "lastUpdate": 1797936374335,
+    "lastUpdateHuman": "2026-12-22 10:46:14 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1877,7 +1877,7 @@
     "region": "NA"
   },
   "971456558460461146": {
-    "nick": "PanArab_1337",
+    "nick": "Ma6un2a_",
     "modes": {
       "nethpot": [
         {
@@ -2892,7 +2892,7 @@
     "region": "NA"
   },
   "827338416223027241": {
-    "nick": "theaurafarmer67",
+    "nick": "LeoncioPradoGuti",
     "modes": {
       "crystal": [
         {
@@ -4863,7 +4863,7 @@
     "region": "EU"
   },
   "1533623186678354104": {
-    "nick": "Satnap",
+    "nick": "trolear",
     "modes": {
       "sword": [
         {
@@ -5262,7 +5262,7 @@
     "region": "SA"
   },
   "1384949060607414334": {
-    "nick": "Saagh_",
+    "nick": "Vishero06",
     "modes": {
       "sword": [
         {
@@ -11847,6 +11847,10 @@
         {
           "tier": "LT4",
           "at": 1797045878777
+        },
+        {
+          "tier": "HT5",
+          "at": 1797913136195
         }
       ],
       "crystal": [
@@ -14814,6 +14818,10 @@
         {
           "tier": "HT4",
           "at": 1796346005418
+        },
+        {
+          "tier": "HT5",
+          "at": 1797911873975
         }
       ],
       "uhc": [
@@ -18272,6 +18280,10 @@
         {
           "tier": "HT5",
           "at": 1795231269974
+        },
+        {
+          "tier": "LT5",
+          "at": 1797911323053
         }
       ],
       "nethpot": [
@@ -21398,6 +21410,12 @@
           "tier": "LT3",
           "at": 1797210764984
         }
+      ],
+      "sword": [
+        {
+          "tier": "HT4",
+          "at": 1797914150617
+        }
       ]
     },
     "region": "SA"
@@ -21928,5 +21946,39 @@
       ]
     },
     "region": "AS"
+  },
+  "1383629071031992362": {
+    "nick": "xVlzkb",
+    "modes": {},
+    "region": "SA"
+  },
+  "1564690670470303865": {
+    "nick": "z0umi",
+    "modes": {},
+    "region": "NA"
+  },
+  "1507813885225336972": {
+    "nick": "Rezuria7",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1797913522053
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1423520744234815591": {
+    "nick": "Forgottief",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1797914067862
+        }
+      ]
+    },
+    "region": "NA"
   }
 }
