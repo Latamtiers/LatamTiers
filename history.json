@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797893729767,
-    "lastUpdateHuman": "2026-12-21 22:55:29 UTC",
+    "lastUpdate": 1797910764003,
+    "lastUpdateHuman": "2026-12-22 03:39:24 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -3055,7 +3055,7 @@
     "region": "NA"
   },
   "1272241051276673077": {
-    "nick": "zFraw_",
+    "nick": "VolaoEnNeopren",
     "modes": {
       "uhc": [
         {
@@ -4730,6 +4730,10 @@
         {
           "tier": "LT5",
           "at": 1795227848328
+        },
+        {
+          "tier": "LT3",
+          "at": 1797910725167
         }
       ],
       "sword": [
@@ -4740,6 +4744,10 @@
         {
           "tier": "HT5",
           "at": 1795390227550
+        },
+        {
+          "tier": "LT3",
+          "at": 1797910445101
         }
       ],
       "nethpot": [
@@ -7959,7 +7967,7 @@
     "region": "NA"
   },
   "1180198392870219847": {
-    "nick": "69Azael",
+    "nick": "WhoIsAzael",
     "modes": {},
     "region": "NA"
   },
@@ -12553,7 +12561,7 @@
     "region": "SA"
   },
   "469239893441249281": {
-    "nick": "YourDeadDrop_",
+    "nick": "Enxgma_",
     "modes": {},
     "region": "SA"
   },
@@ -18831,7 +18839,7 @@
     "region": "NA"
   },
   "829091777717338164": {
-    "nick": "Kurooox",
+    "nick": "yKurox",
     "modes": {
       "nethpot": [
         {

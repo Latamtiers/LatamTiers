@@ -1117,7 +1117,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 249
+      "tests": 251
     },
     "staff": {
       "rango": "Discord Mod"
@@ -3500,7 +3500,7 @@
     "staff": null
   },
   "1180198392870219847": {
-    "nick": "69Azael",
+    "nick": "WhoIsAzael",
     "region": "NA",
     "tiers": {
       "MAZO": {
@@ -13947,7 +13947,7 @@
     "staff": null
   },
   "829091777717338164": {
-    "nick": "Kurooox",
+    "nick": "yKurox",
     "region": "NA",
     "tiers": {
       "NETHPOT": {
@@ -20981,16 +20981,16 @@
         "obtained_at": "2026-11-30T23:45:11.494635+00:00"
       },
       "CRYSTAL": {
-        "tier": "LT5",
-        "obtained_at": "2026-11-21T02:24:08.328955+00:00"
+        "tier": "LT3",
+        "obtained_at": "2026-12-22T03:38:45.167607+00:00"
       },
       "UHC": {
         "tier": "LT4",
         "obtained_at": "2026-11-20T02:59:32.979891+00:00"
       },
       "SWORD": {
-        "tier": "HT5",
-        "obtained_at": "2026-11-22T23:30:27.550443+00:00"
+        "tier": "LT3",
+        "obtained_at": "2026-12-22T03:34:05.101913+00:00"
       },
       "MAZO": {
         "tier": "HT5",
@@ -21014,8 +21014,8 @@
     "uuid": "2602adfa-58ec-4734-a707-f98a29d00333",
     "peaks": {
       "NETHPOT": "LT4",
-      "SWORD": "LT4",
-      "CRYSTAL": "LT4",
+      "SWORD": "LT3",
+      "CRYSTAL": "LT3",
       "DIAMOND POT": "LT4",
       "MAZO": "HT4",
       "UHC": "LT4",
@@ -22495,7 +22495,7 @@
     }
   },
   "1272241051276673077": {
-    "nick": "zFraw_",
+    "nick": "VolaoEnNeopren",
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
@@ -27497,7 +27497,7 @@
     "staff": null
   },
   "469239893441249281": {
-    "nick": "YourDeadDrop_",
+    "nick": "Enxgma_",
     "region": "SA",
     "tiers": {},
     "verificado": true,
@@ -32231,7 +32231,7 @@
         "SWORD",
         "DIAMOND POT"
       ],
-      "tests": 15
+      "tests": 16
     },
     "staff": null
   },
