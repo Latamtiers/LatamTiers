@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797993924900,
-    "lastUpdateHuman": "2026-12-23 02:45:24 UTC",
+    "lastUpdate": 1798017017807,
+    "lastUpdateHuman": "2026-12-23 09:10:17 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -143,6 +143,10 @@
         {
           "tier": "HT5",
           "at": 1793738165691
+        },
+        {
+          "tier": "LT4",
+          "at": 1798001657844
         }
       ],
       "crystal": [
@@ -1777,6 +1781,10 @@
         {
           "tier": "HT5",
           "at": 1793686736222
+        },
+        {
+          "tier": "LT4",
+          "at": 1798002411737
         }
       ],
       "crystal": [
@@ -2484,7 +2492,7 @@
     "region": "NA"
   },
   "1282436307171278859": {
-    "nick": "KnightSlayerX6",
+    "nick": "MikuMikuKnight",
     "modes": {
       "nethpot": [
         {
@@ -13374,7 +13382,7 @@
     "region": "EU"
   },
   "1295120604856324146": {
-    "nick": "IceR3ign",
+    "nick": "BLITZZLIVE",
     "modes": {},
     "region": "NA"
   },
@@ -15322,6 +15330,10 @@
         {
           "tier": "LT4",
           "at": 1793901771650
+        },
+        {
+          "tier": "HT5",
+          "at": 1798002990023
         }
       ],
       "nethpot": [
@@ -17375,6 +17387,12 @@
         {
           "tier": "LT4",
           "at": 1794462357449
+        }
+      ],
+      "smp": [
+        {
+          "tier": "LT4",
+          "at": 1798005364128
         }
       ]
     },
@@ -19774,6 +19792,12 @@
           "tier": "LT4",
           "at": 1796166640324
         }
+      ],
+      "smp": [
+        {
+          "tier": "LT4",
+          "at": 1798004278990
+        }
       ]
     },
     "region": "NA"
@@ -19920,6 +19944,12 @@
         {
           "tier": "HT5",
           "at": 1797968569702
+        }
+      ],
+      "smp": [
+        {
+          "tier": "LT5",
+          "at": 1798005779347
         }
       ]
     },
@@ -22157,6 +22187,12 @@
           "tier": "HT5",
           "at": 1797974575768
         }
+      ],
+      "smp": [
+        {
+          "tier": "LT5",
+          "at": 1798006206872
+        }
       ]
     },
     "region": "NA/SA"
@@ -22480,5 +22516,15 @@
     "nick": "paradoxwithin",
     "modes": {},
     "region": "NA"
+  },
+  "1073027660852244500": {
+    "nick": "PelicanXV",
+    "modes": {},
+    "region": "NA"
+  },
+  "1577361421887471629": {
+    "nick": "PublicLogs4670",
+    "modes": {},
+    "region": "AS"
   }
 }

@@ -115,6 +115,10 @@
     "nick": "tedda",
     "region": "NA/SA",
     "tiers": {
+      "SMP": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-23T06:10:06.872448+00:00"
+      },
       "CRYSTAL": {
         "tier": "LT5",
         "obtained_at": "2026-12-22T21:32:58.848584+00:00"
@@ -139,7 +143,8 @@
       "NETHPOT": "LT4",
       "DIAMOND POT": "HT4",
       "AXE": "HT5",
-      "CRYSTAL": "LT5"
+      "CRYSTAL": "LT5",
+      "SMP": "LT5"
     },
     "tester": null,
     "staff": null
@@ -490,6 +495,10 @@
     "nick": "AvantiiEr0me",
     "region": "NA/SA",
     "tiers": {
+      "SMP": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-23T06:02:59.347021+00:00"
+      },
       "CRYSTAL": {
         "tier": "HT4",
         "obtained_at": "2026-12-20T03:13:15.127937+00:00"
@@ -524,7 +533,8 @@
       "NETHPOT": "LT4",
       "MAZO": "HT5",
       "DIAMOND POT": "HT5",
-      "AXE": "HT5"
+      "AXE": "HT5",
+      "SMP": "LT5"
     },
     "tester": null,
     "staff": null
@@ -3857,6 +3867,17 @@
     "peaks": {
       "MAZO": "LT5"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1073027660852244500": {
+    "nick": "PelicanXV",
+    "region": "NA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "c1370838-6031-45fe-8974-38530a45bc77",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -8174,6 +8195,10 @@
     "nick": "Raiorikx",
     "region": "SA",
     "tiers": {
+      "SMP": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-23T05:56:04.128601+00:00"
+      },
       "UHC": {
         "tier": "LT4",
         "obtained_at": "2026-11-12T05:45:57.449472+00:00"
@@ -8193,7 +8218,8 @@
     "peaks": {
       "MAZO": "LT3",
       "DIAMOND POT": "LT5",
-      "UHC": "LT4"
+      "UHC": "LT4",
+      "SMP": "LT4"
     },
     "tester": null,
     "staff": null
@@ -14667,7 +14693,7 @@
     "staff": null
   },
   "1295120604856324146": {
-    "nick": "IceR3ign",
+    "nick": "BLITZZLIVE",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -15482,8 +15508,8 @@
     "region": "SA",
     "tiers": {
       "SMP": {
-        "tier": "LT4",
-        "obtained_at": "2026-11-05T18:02:51.650076+00:00"
+        "tier": "HT5",
+        "obtained_at": "2026-12-23T05:16:30.023884+00:00"
       },
       "CRYSTAL": {
         "tier": "LT3",
@@ -20434,8 +20460,8 @@
     "region": "NA",
     "tiers": {
       "SMP": {
-        "tier": "HT5",
-        "obtained_at": "2026-11-03T06:18:56.222324+00:00"
+        "tier": "LT4",
+        "obtained_at": "2026-12-23T05:06:51.737630+00:00"
       },
       "CRYSTAL": {
         "tier": "HT5",
@@ -20476,7 +20502,7 @@
       "MAZO": "LT4",
       "SWORD": "LT3",
       "AXE": "LT4",
-      "SMP": "HT5",
+      "SMP": "LT4",
       "CRYSTAL": "HT5"
     },
     "tester": null,
@@ -20574,6 +20600,10 @@
     "nick": "lianykz",
     "region": "NA",
     "tiers": {
+      "SMP": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-23T05:37:58.990097+00:00"
+      },
       "UHC": {
         "tier": "LT4",
         "obtained_at": "2026-12-01T03:40:09.224732+00:00"
@@ -20603,7 +20633,8 @@
       "UHC": "LT4",
       "DIAMOND POT": "LT4",
       "SWORD": "LT3",
-      "AXE": "LT4"
+      "AXE": "LT4",
+      "SMP": "LT4"
     },
     "tester": null,
     "staff": null
@@ -25323,8 +25354,8 @@
     "region": "NA",
     "tiers": {
       "SMP": {
-        "tier": "HT5",
-        "obtained_at": "2026-11-03T20:36:05.691355+00:00"
+        "tier": "LT4",
+        "obtained_at": "2026-12-23T04:54:17.844942+00:00"
       },
       "CRYSTAL": {
         "tier": "LT4",
@@ -25365,7 +25396,7 @@
       "UHC": "LT3",
       "SWORD": "LT3",
       "AXE": "LT3",
-      "SMP": "HT5",
+      "SMP": "LT4",
       "CRYSTAL": "LT4"
     },
     "tester": {
@@ -28061,6 +28092,17 @@
     "peaks": {
       "MAZO": "HT4"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1577361421887471629": {
+    "nick": "PublicLogs4670",
+    "region": "AS",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "f6545483-0f23-400b-9e13-8f6dca9d2bd3",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -31008,7 +31050,7 @@
       "modalidades": [
         "SMP"
       ],
-      "tests": 15
+      "tests": 23
     },
     "staff": null
   },
@@ -34356,7 +34398,7 @@
     "staff": null
   },
   "1282436307171278859": {
-    "nick": "KnightSlayerX6",
+    "nick": "MikuMikuKnight",
     "region": "EU",
     "tiers": {
       "NETHPOT": {
