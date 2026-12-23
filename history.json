@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798043675231,
-    "lastUpdateHuman": "2026-12-23 16:34:35 UTC",
+    "lastUpdate": 1798061415378,
+    "lastUpdateHuman": "2026-12-23 21:30:15 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -41,7 +41,7 @@
     "region": "EU"
   },
   "689350744880840704": {
-    "nick": "repulovesdiana",
+    "nick": "GothamSword",
     "modes": {
       "sword": [
         {
@@ -4022,6 +4022,12 @@
         {
           "tier": "HT5",
           "at": 1797433217459
+        }
+      ],
+      "uhc": [
+        {
+          "tier": "HT5",
+          "at": 1798044301080
         }
       ]
     },
@@ -10652,7 +10658,7 @@
     "region": "NA"
   },
   "1496328549039210596": {
-    "nick": "Hogarerra",
+    "nick": "Trynext_teamo",
     "modes": {},
     "region": "NA"
   },
@@ -19160,7 +19166,7 @@
     "region": "SA"
   },
   "1458921889324863580": {
-    "nick": "OhMoonlight",
+    "nick": "ST4RF4LLS_",
     "modes": {
       "nethpot": [
         {
@@ -22226,7 +22232,14 @@
   },
   "1506022611325550624": {
     "nick": "RaptorX332",
-    "modes": {},
+    "modes": {
+      "uhc": [
+        {
+          "tier": "LT5",
+          "at": 1798045269751
+        }
+      ]
+    },
     "region": "EU"
   },
   "1264498351332655186": {
@@ -22491,6 +22504,12 @@
           "tier": "LT5",
           "at": 1797984711867
         }
+      ],
+      "uhc": [
+        {
+          "tier": "HT5",
+          "at": 1798044910567
+        }
       ]
     },
     "region": "SA"
@@ -22526,5 +22545,25 @@
     "nick": "PublicLogs4670",
     "modes": {},
     "region": "AS"
+  },
+  "1506496878793986112": {
+    "nick": "_Airzy_",
+    "modes": {},
+    "region": "EU"
+  },
+  "1397632870251757639": {
+    "nick": "kaczka_221",
+    "modes": {},
+    "region": "EU"
+  },
+  "1498492767951650897": {
+    "nick": "Henriqu_Banguela",
+    "modes": {},
+    "region": "SA"
+  },
+  "737807745784348762": {
+    "nick": "hota4200",
+    "modes": {},
+    "region": "SA"
   }
 }

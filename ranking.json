@@ -4303,7 +4303,7 @@
     "staff": null
   },
   "1496328549039210596": {
-    "nick": "Hogarerra",
+    "nick": "Trynext_teamo",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -5523,6 +5523,17 @@
     "tester": null,
     "staff": null
   },
+  "1506496878793986112": {
+    "nick": "_Airzy_",
+    "region": "EU",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "687db8cc-335b-4b08-863f-96e9a3570a6f",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
   "1257531639370874910": {
     "nick": "fbyih",
     "region": "SA",
@@ -6037,7 +6048,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 20
+      "tests": 22
     },
     "staff": null
   },
@@ -6048,6 +6059,10 @@
       "CRYSTAL": {
         "tier": "LT5",
         "obtained_at": "2026-12-23T00:31:17.101152+00:00"
+      },
+      "UHC": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-23T16:55:10.567428+00:00"
       },
       "NETHPOT": {
         "tier": "LT5",
@@ -6064,7 +6079,8 @@
     "peaks": {
       "NETHPOT": "LT5",
       "DIAMOND POT": "LT5",
-      "CRYSTAL": "LT5"
+      "CRYSTAL": "LT5",
+      "UHC": "HT5"
     },
     "tester": null,
     "staff": null
@@ -6330,11 +6346,23 @@
   "1506022611325550624": {
     "nick": "RaptorX332",
     "region": "EU",
-    "tiers": {},
+    "tiers": {
+      "UHC": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-23T17:01:09.751126+00:00"
+      },
+      "MAZO": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-23T18:50:40.295154+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "632761e6-f173-4d34-aa08-3dabda564b6d",
-    "peaks": {},
+    "peaks": {
+      "UHC": "LT5",
+      "MAZO": "HT5"
+    },
     "tester": null,
     "staff": null
   },
@@ -6849,6 +6877,17 @@
     "verificado": true,
     "cuenta": "premium",
     "uuid": "a311d0fc-05c3-4efb-ac4c-bc66eceb9c21",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
+  "1397632870251757639": {
+    "nick": "kaczka_221",
+    "region": "EU",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "2102273b-7503-49d2-ab4f-0096bfa29928",
     "peaks": {},
     "tester": null,
     "staff": null
@@ -22140,6 +22179,17 @@
     "tester": null,
     "staff": null
   },
+  "1498492767951650897": {
+    "nick": "Henriqu_Banguela",
+    "region": "SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "401db710-0271-4213-ba71-6d5f2fefb8fb",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
   "1295244792719999001": {
     "nick": "IDKauidos",
     "region": "NA",
@@ -24037,7 +24087,7 @@
     "staff": null
   },
   "1458921889324863580": {
-    "nick": "OhMoonlight",
+    "nick": "ST4RF4LLS_",
     "region": "NA/EU",
     "tiers": {
       "CRYSTAL": {
@@ -25405,7 +25455,7 @@
         "UHC",
         "AXE"
       ],
-      "tests": 57
+      "tests": 61
     },
     "staff": null
   },
@@ -28523,6 +28573,10 @@
         "tier": "LT4",
         "obtained_at": "2026-11-06T17:46:35.081908+00:00"
       },
+      "UHC": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-23T16:45:01.080276+00:00"
+      },
       "SWORD": {
         "tier": "HT5",
         "obtained_at": "2026-10-15T21:30:03.595161+00:00"
@@ -28553,7 +28607,8 @@
       "AXE": "HT5",
       "SMP": "LT4",
       "MAZO": "LT5",
-      "NETHPOT": "HT5"
+      "NETHPOT": "HT5",
+      "UHC": "HT5"
     },
     "tester": null,
     "staff": null
@@ -29822,6 +29877,24 @@
     "tester": null,
     "staff": null
   },
+  "737807745784348762": {
+    "nick": "hota4200",
+    "region": "SA",
+    "tiers": {
+      "MAZO": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-23T18:55:15.468681+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "1beb8de8-4e0e-4605-a070-b3a6d073b7e0",
+    "peaks": {
+      "MAZO": "LT5"
+    },
+    "tester": null,
+    "staff": null
+  },
   "1413650649152749618": {
     "nick": "MaybeTheKnight",
     "region": "EU",
@@ -30592,7 +30665,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 50
+      "tests": 51
     },
     "staff": null
   },
@@ -32384,7 +32457,7 @@
     "staff": null
   },
   "689350744880840704": {
-    "nick": "repulovesdiana",
+    "nick": "GothamSword",
     "region": "SA",
     "tiers": {
       "SWORD": {
