@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1797978498233,
-    "lastUpdateHuman": "2026-12-22 22:28:18 UTC",
+    "lastUpdate": 1797993924900,
+    "lastUpdateHuman": "2026-12-23 02:45:24 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -4595,7 +4595,7 @@
     "region": "EU"
   },
   "1208211589178593383": {
-    "nick": "BestChite4r",
+    "nick": "Desintegradx",
     "modes": {
       "sword": [
         {
@@ -11661,7 +11661,7 @@
     "region": "NA"
   },
   "1549953592109039737": {
-    "nick": "Nicroxis",
+    "nick": "SoyVoid",
     "modes": {
       "crystal": [
         {
@@ -13595,6 +13595,10 @@
         {
           "tier": "LT4",
           "at": 1792899652947
+        },
+        {
+          "tier": "HT5",
+          "at": 1797986431984
         }
       ]
     },
@@ -18348,6 +18352,10 @@
         {
           "tier": "HT5",
           "at": 1797288173899
+        },
+        {
+          "tier": "LT5",
+          "at": 1797981236944
         }
       ]
     },
@@ -21662,6 +21670,10 @@
         {
           "tier": "HT5",
           "at": 1797343538124
+        },
+        {
+          "tier": "LT5",
+          "at": 1797981611294
         }
       ]
     },
@@ -22195,7 +22207,14 @@
   },
   "993325485683650670": {
     "nick": "ItsSxOme",
-    "modes": {},
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "LT4",
+          "at": 1797982040641
+        }
+      ]
+    },
     "region": "NA"
   },
   "1353897500536213624": {
@@ -22421,5 +22440,45 @@
       ]
     },
     "region": "NA/EU"
+  },
+  "1421917641240477726": {
+    "nick": "LV_LEVI",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1797985877101
+        }
+      ],
+      "nethpot": [
+        {
+          "tier": "LT5",
+          "at": 1797984711867
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1499710939401031771": {
+    "nick": "zyrexmaster",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT5",
+          "at": 1797980857438
+        }
+      ]
+    },
+    "region": "EU"
+  },
+  "1514378441607348304": {
+    "nick": "_onpeak07",
+    "modes": {},
+    "region": "NA"
+  },
+  "1535956839500484648": {
+    "nick": "paradoxwithin",
+    "modes": {},
+    "region": "NA"
   }
 }
