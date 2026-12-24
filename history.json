@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798125486144,
-    "lastUpdateHuman": "2026-12-24 15:18:06 UTC",
+    "lastUpdate": 1798144963193,
+    "lastUpdateHuman": "2026-12-24 20:42:43 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -9065,7 +9065,7 @@
     "region": "NA"
   },
   "1385249002080960704": {
-    "nick": "NaoEstouPronta",
+    "nick": "IamKxiser",
     "modes": {
       "crystal": [
         {
@@ -9825,7 +9825,7 @@
     "region": "NA"
   },
   "1025270620415590422": {
-    "nick": "i303_",
+    "nick": "9x19Manguito",
     "modes": {
       "sword": [
         {
@@ -12242,7 +12242,7 @@
     "region": "SA"
   },
   "1386796965613801512": {
-    "nick": "PablitoSixSeven",
+    "nick": "PablitoPesad1lla",
     "modes": {
       "sword": [
         {
@@ -12660,7 +12660,7 @@
     "region": "NA"
   },
   "1251610013554708582": {
-    "nick": "qked_",
+    "nick": "Shahidul_",
     "modes": {},
     "region": "SA"
   },
@@ -15368,6 +15368,10 @@
         {
           "tier": "HT5",
           "at": 1794256665615
+        },
+        {
+          "tier": "LT4",
+          "at": 1798142990290
         }
       ],
       "crystal": [
@@ -15786,7 +15790,7 @@
     "region": "NA"
   },
   "1222953248466407484": {
-    "nick": "Porteexxx",
+    "nick": "UnMesMasSinElla_",
     "modes": {},
     "region": "EU"
   },
@@ -16250,7 +16254,7 @@
     "region": "EU"
   },
   "617507679069405338": {
-    "nick": "DR_PROFESSOR27",
+    "nick": "Alcaili",
     "modes": {},
     "region": "NA"
   },
@@ -16373,7 +16377,7 @@
     "region": "SA"
   },
   "755624414242013295": {
-    "nick": "Rekesonszz",
+    "nick": "zFigaro",
     "modes": {},
     "region": "NA"
   },
@@ -17137,6 +17141,12 @@
         {
           "tier": "LT4",
           "at": 1797971774854
+        }
+      ],
+      "uhc": [
+        {
+          "tier": "LT3",
+          "at": 1798144643245
         }
       ]
     },
@@ -20022,6 +20032,12 @@
           "tier": "HT5",
           "at": 1796226077280
         }
+      ],
+      "axe": [
+        {
+          "tier": "LT5",
+          "at": 1798143831579
+        }
       ]
     },
     "region": "SA"
@@ -22483,7 +22499,7 @@
     "region": "NA"
   },
   "1444660884860440779": {
-    "nick": "AndrewGamer276",
+    "nick": "TheMathpoint_",
     "modes": {
       "uhc": [
         {
@@ -22574,5 +22590,15 @@
     "nick": "SesuBillse",
     "modes": {},
     "region": "NA/EU"
+  },
+  "1187355494998880387": {
+    "nick": "NotReded",
+    "modes": {},
+    "region": "AS"
+  },
+  "1231797852506951725": {
+    "nick": "desconocernos",
+    "modes": {},
+    "region": "NA"
   }
 }
