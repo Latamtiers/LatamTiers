@@ -1160,7 +1160,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 254
+      "tests": 255
     },
     "staff": {
       "rango": "Discord Mod"
@@ -3632,7 +3632,7 @@
     "staff": null
   },
   "766383074803974204": {
-    "nick": "SlashNotFound",
+    "nick": "zPerplexity",
     "region": "NA/SA",
     "tiers": {
       "SWORD": {
@@ -5206,13 +5206,18 @@
       "SWORD": {
         "tier": "HT5",
         "obtained_at": "2026-12-19T05:59:17.127898+00:00"
+      },
+      "MAZO": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-24T05:29:09.959070+00:00"
       }
     },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "db3e3810-3706-461c-85ac-3901e786fb05",
     "peaks": {
-      "SWORD": "HT5"
+      "SWORD": "HT5",
+      "MAZO": "LT5"
     },
     "tester": null,
     "staff": null
@@ -7686,6 +7691,17 @@
     "peaks": {
       "SWORD": "LT3"
     },
+    "tester": null,
+    "staff": null
+  },
+  "489250787180937226": {
+    "nick": "SesuBillse",
+    "region": "NA/EU",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "18d0d6da-18b6-4f9b-9a65-4547e1055e41",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
@@ -11084,8 +11100,8 @@
     "region": "NA/SA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "LT4",
-        "obtained_at": "2026-12-04T22:35:39.064059+00:00"
+        "tier": "HT4",
+        "obtained_at": "2026-12-24T02:14:14.977683+00:00"
       },
       "SWORD": {
         "tier": "LT3",
@@ -11104,7 +11120,7 @@
     "cuenta": "premium",
     "uuid": "f959338c-56dd-49a6-974d-64c9acc25c06",
     "peaks": {
-      "CRYSTAL": "LT4",
+      "CRYSTAL": "HT4",
       "NETHPOT": "LT4",
       "SWORD": "LT3",
       "MAZO": "HT5"
@@ -18763,7 +18779,7 @@
         "SWORD",
         "DIAMOND POT"
       ],
-      "tests": 21
+      "tests": 22
     },
     "staff": null
   },
@@ -18824,7 +18840,7 @@
     "staff": null
   },
   "1114009393957187675": {
-    "nick": "Hightolow1",
+    "nick": "yn1t",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -29545,7 +29561,7 @@
     "staff": null
   },
   "1383991866860634133": {
-    "nick": "driww",
+    "nick": "CapyDriw",
     "region": "NA",
     "tiers": {
       "NETHPOT": {
@@ -30672,7 +30688,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 52
+      "tests": 53
     },
     "staff": null
   },
@@ -30968,7 +30984,7 @@
     "staff": null
   },
   "1448022384555589653": {
-    "nick": "V0idReaperyt",
+    "nick": "kingkittyxx_love",
     "region": "EU",
     "tiers": {
       "MAZO": {
