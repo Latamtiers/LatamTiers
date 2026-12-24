@@ -3873,11 +3873,18 @@
   "1073027660852244500": {
     "nick": "PelicanXV",
     "region": "NA",
-    "tiers": {},
+    "tiers": {
+      "MAZO": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-23T21:46:43.329548+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "c1370838-6031-45fe-8974-38530a45bc77",
-    "peaks": {},
+    "peaks": {
+      "MAZO": "LT3"
+    },
     "tester": null,
     "staff": null
   },
@@ -30665,7 +30672,7 @@
       "modalidades": [
         "MAZO"
       ],
-      "tests": 51
+      "tests": 52
     },
     "staff": null
   },
