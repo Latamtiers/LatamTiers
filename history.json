@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798209650990,
-    "lastUpdateHuman": "2026-12-25 14:40:50 UTC",
+    "lastUpdate": 1798229254363,
+    "lastUpdateHuman": "2026-12-25 20:07:34 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -7067,7 +7067,7 @@
     "region": "NA"
   },
   "1414620982009921682": {
-    "nick": "Gianpro_096",
+    "nick": "yFemme",
     "modes": {
       "uhc": [
         {
@@ -8114,6 +8114,10 @@
         {
           "tier": "LT4",
           "at": 1793687972634
+        },
+        {
+          "tier": "HT4",
+          "at": 1798223475527
         }
       ],
       "crystal": [
@@ -9685,7 +9689,7 @@
     "region": "NA"
   },
   "822857177261015061": {
-    "nick": "PiperRank35",
+    "nick": "0diogliebrei",
     "modes": {
       "nethpot": [
         {
@@ -18930,6 +18934,12 @@
           "tier": "HT5",
           "at": 1796167235885
         }
+      ],
+      "smp": [
+        {
+          "tier": "LT5",
+          "at": 1798222549989
+        }
       ]
     },
     "region": "NA"
@@ -22634,6 +22644,12 @@
           "tier": "HT5",
           "at": 1797980857438
         }
+      ],
+      "smp": [
+        {
+          "tier": "LT4",
+          "at": 1798222324799
+        }
       ]
     },
     "region": "EU"
@@ -22811,6 +22827,12 @@
           "tier": "HT5",
           "at": 1798152749208
         }
+      ],
+      "smp": [
+        {
+          "tier": "HT5",
+          "at": 1798224178917
+        }
       ]
     },
     "region": "NA"
@@ -22924,5 +22946,10 @@
     "nick": "V3ngence",
     "modes": {},
     "region": "NA/EU"
+  },
+  "1249672386169540622": {
+    "nick": "KrushnaPlayzYT",
+    "modes": {},
+    "region": "AS"
   }
 }
