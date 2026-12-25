@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798159665470,
-    "lastUpdateHuman": "2026-12-25 00:47:45 UTC",
+    "lastUpdate": 1798182273188,
+    "lastUpdateHuman": "2026-12-25 07:04:33 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -560,7 +560,7 @@
     "region": "NA"
   },
   "1542294654987411597": {
-    "nick": "abbahazeemAFP",
+    "nick": "GDKV",
     "modes": {
       "nethpot": [
         {
@@ -812,7 +812,7 @@
     "region": "NA"
   },
   "1500604401243656264": {
-    "nick": "AmoryJazz",
+    "nick": "6mday",
     "modes": {
       "crystal": [
         {
@@ -14464,6 +14464,10 @@
         {
           "tier": "LT4",
           "at": 1794881321148
+        },
+        {
+          "tier": "HT5",
+          "at": 1798166240411
         }
       ]
     },
@@ -18901,6 +18905,10 @@
         {
           "tier": "LT4",
           "at": 1796001573218
+        },
+        {
+          "tier": "HT4",
+          "at": 1798164794946
         }
       ],
       "nethpot": [
@@ -20000,6 +20008,12 @@
         {
           "tier": "LT5",
           "at": 1798005779347
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1798161134515
         }
       ]
     },
@@ -21668,7 +21682,7 @@
     "region": "SA"
   },
   "1510045782428876904": {
-    "nick": "ChrisVex_",
+    "nick": "ChrisVxe",
     "modes": {
       "crystal": [
         {
@@ -22209,7 +22223,14 @@
   },
   "1364380742611636319": {
     "nick": "creaper89O1",
-    "modes": {},
+    "modes": {
+      "sword": [
+        {
+          "tier": "HT4",
+          "at": 1798161813985
+        }
+      ]
+    },
     "region": "NA"
   },
   "1494120435611205715": {
@@ -22445,6 +22466,12 @@
         {
           "tier": "HT5",
           "at": 1797976283020
+        }
+      ],
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1798162584095
         }
       ]
     },
@@ -22750,7 +22777,7 @@
     "region": "SA"
   },
   "1365694472431734897": {
-    "nick": "lspolah",
+    "nick": "caatth",
     "modes": {},
     "region": "NA"
   },
@@ -22851,5 +22878,51 @@
     "nick": "ItzPancakeGod",
     "modes": {},
     "region": "NA"
+  },
+  "1502046478040961104": {
+    "nick": "Ivan",
+    "modes": {
+      "sword": [
+        {
+          "tier": "HT4",
+          "at": 1798163378300
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "379054755076505600": {
+    "nick": "bodolel",
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1798161483788
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1056868600734027856": {
+    "nick": "D3adSho7",
+    "modes": {},
+    "region": "EU"
+  },
+  "1251343710382198806": {
+    "nick": "Holadany662",
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1798164202285
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1227040683987304449": {
+    "nick": "V3ngence",
+    "modes": {},
+    "region": "NA/EU"
   }
 }
