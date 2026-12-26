@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798303204430,
-    "lastUpdateHuman": "2026-12-26 16:40:04 UTC",
+    "lastUpdate": 1798316847792,
+    "lastUpdateHuman": "2026-12-26 20:27:27 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -8428,7 +8428,7 @@
     "region": "EU"
   },
   "1504869898483138621": {
-    "nick": "Apavoroo",
+    "nick": "Barbosinha2013",
     "modes": {
       "sword": [
         {
@@ -22404,7 +22404,7 @@
     "region": "EU"
   },
   "1319615533250777109": {
-    "nick": "rpio",
+    "nick": "xzRomio",
     "modes": {
       "crystal": [
         {
@@ -22997,6 +22997,11 @@
         }
       ]
     },
+    "region": "SA"
+  },
+  "1553643798507028520": {
+    "nick": "santi_xcvb",
+    "modes": {},
     "region": "SA"
   }
 }

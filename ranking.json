@@ -11596,7 +11596,7 @@
     "staff": null
   },
   "1319615533250777109": {
-    "nick": "rpio",
+    "nick": "xzRomio",
     "region": "EU",
     "tiers": {
       "CRYSTAL": {
@@ -26346,7 +26346,7 @@
     "staff": null
   },
   "1504869898483138621": {
-    "nick": "Apavoroo",
+    "nick": "Barbosinha2013",
     "region": "SA",
     "tiers": {
       "SWORD": {
@@ -26355,8 +26355,8 @@
       }
     },
     "verificado": true,
-    "cuenta": "cracked",
-    "uuid": null,
+    "cuenta": "premium",
+    "uuid": "25e7221e-aa1d-41f4-875a-f95a70809db4",
     "peaks": {
       "SWORD": "LT4"
     },
@@ -27202,6 +27202,17 @@
       "SWORD": "LT4",
       "CRYSTAL": "LT3"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1553643798507028520": {
+    "nick": "santi_xcvb",
+    "region": "SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "22124888-b28d-4080-9057-d7cf464d16f3",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
