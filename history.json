@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798316847792,
-    "lastUpdateHuman": "2026-12-26 20:27:27 UTC",
+    "lastUpdate": 1798329193312,
+    "lastUpdateHuman": "2026-12-26 23:53:13 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -6841,6 +6841,10 @@
         {
           "tier": "HT5",
           "at": 1795580672144
+        },
+        {
+          "tier": "HT4",
+          "at": 1798317176472
         }
       ],
       "crystal": [
@@ -18668,7 +18672,7 @@
     "region": "NA"
   },
   "623670436420386817": {
-    "nick": "asdvd",
+    "nick": "iLamento",
     "modes": {
       "nethpot": [
         {
@@ -22050,6 +22054,10 @@
         {
           "tier": "HT5",
           "at": 1797658219116
+        },
+        {
+          "tier": "HT4",
+          "at": 1798317523202
         }
       ]
     },
@@ -22102,7 +22110,7 @@
     "region": "AS"
   },
   "820426695944699964": {
-    "nick": "FreestyleAK47",
+    "nick": "TurkishQuarteX",
     "modes": {},
     "region": "EU"
   },
@@ -23001,6 +23009,23 @@
   },
   "1553643798507028520": {
     "nick": "santi_xcvb",
+    "modes": {
+      "sword": [
+        {
+          "tier": "HT4",
+          "at": 1798317838602
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1511537894332825696": {
+    "nick": "qKyvz",
+    "modes": {},
+    "region": "SA"
+  },
+  "1179197478042607778": {
+    "nick": "itzzlautaa",
     "modes": {},
     "region": "SA"
   }
