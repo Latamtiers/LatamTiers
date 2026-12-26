@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798242862635,
-    "lastUpdateHuman": "2026-12-25 23:54:22 UTC",
+    "lastUpdate": 1798257225144,
+    "lastUpdateHuman": "2026-12-26 03:53:45 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -5462,7 +5462,7 @@
     "region": "EU"
   },
   "1527533326901055498": {
-    "nick": "Tikibls",
+    "nick": "Tikiproxd",
     "modes": {
       "nethpot": [
         {
@@ -7100,7 +7100,7 @@
     "region": "SA"
   },
   "1465338179077804134": {
-    "nick": "SA1NTHUNT",
+    "nick": "iKwIB",
     "modes": {},
     "region": "SA"
   },
@@ -8733,7 +8733,7 @@
     "region": "NA"
   },
   "1492601323852398864": {
-    "nick": "SylphieLove",
+    "nick": "SophieLoveProxd",
     "modes": {
       "nethpot": [
         {
@@ -12169,6 +12169,10 @@
         {
           "tier": "LT3",
           "at": 1795641731723
+        },
+        {
+          "tier": "HT4",
+          "at": 1798253227896
         }
       ]
     },
@@ -19071,7 +19075,7 @@
     "region": "NA/AS"
   },
   "1174406245617258509": {
-    "nick": "theksie",
+    "nick": "theksieNYAN",
     "modes": {
       "sword": [
         {
@@ -22833,6 +22837,12 @@
           "tier": "HT5",
           "at": 1798224178917
         }
+      ],
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1798252685645
+        }
       ]
     },
     "region": "NA"
@@ -22971,5 +22981,22 @@
     "nick": "Lucraze",
     "modes": {},
     "region": "EU"
+  },
+  "822849691431469107": {
+    "nick": "Joaodacacada",
+    "modes": {},
+    "region": "SA"
+  },
+  "1238956758303768577": {
+    "nick": "qD3mon_",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1798252041573
+        }
+      ]
+    },
+    "region": "SA"
   }
 }
