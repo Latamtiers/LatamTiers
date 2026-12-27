@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798340855844,
-    "lastUpdateHuman": "2026-12-27 03:07:35 UTC",
+    "lastUpdate": 1798366017738,
+    "lastUpdateHuman": "2026-12-27 10:06:57 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -7413,7 +7413,7 @@
     "region": "EU"
   },
   "1560739271592386645": {
-    "nick": "recconected",
+    "nick": "iSantixSixSeven_",
     "modes": {
       "uhc": [
         {
@@ -20590,6 +20590,10 @@
         {
           "tier": "LT3",
           "at": 1797391550249
+        },
+        {
+          "tier": "HT3",
+          "at": 1798356475906
         }
       ],
       "nethpot": [
