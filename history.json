@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798390546615,
-    "lastUpdateHuman": "2026-12-27 16:55:46 UTC",
+    "lastUpdate": 1798406013174,
+    "lastUpdateHuman": "2026-12-27 21:13:33 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -10356,6 +10356,12 @@
           "tier": "LT3",
           "at": 1797311566385
         }
+      ],
+      "uhc": [
+        {
+          "tier": "LT4",
+          "at": 1798398466892
+        }
       ]
     },
     "region": "NA"
@@ -11841,7 +11847,7 @@
     "region": "SA"
   },
   "1298333595022131300": {
-    "nick": "Aoifx",
+    "nick": "1Raul",
     "modes": {
       "sword": [
         {
@@ -15942,6 +15948,10 @@
         {
           "tier": "HT5",
           "at": 1794098874272
+        },
+        {
+          "tier": "LT4",
+          "at": 1798401902262
         }
       ]
     },
@@ -22255,6 +22265,12 @@
           "tier": "HT4",
           "at": 1798161813985
         }
+      ],
+      "uhc": [
+        {
+          "tier": "HT5",
+          "at": 1798401192724
+        }
       ]
     },
     "region": "NA"
@@ -22336,7 +22352,14 @@
   },
   "1213374279228456970": {
     "nick": "K4kz",
-    "modes": {},
+    "modes": {
+      "uhc": [
+        {
+          "tier": "LT5",
+          "at": 1798399153511
+        }
+      ]
+    },
     "region": "NA"
   },
   "1200208233827139625": {
@@ -23032,5 +23055,34 @@
     "nick": "itzzlautaa",
     "modes": {},
     "region": "SA"
+  },
+  "1494057660801224744": {
+    "nick": "scibidi_michael",
+    "modes": {},
+    "region": "EU"
+  },
+  "1376222438932742144": {
+    "nick": "soufx",
+    "modes": {
+      "nethpot": [
+        {
+          "tier": "HT3",
+          "at": 1798401666518
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1321991218263097415": {
+    "nick": "rayzzer_miau",
+    "modes": {
+      "uhc": [
+        {
+          "tier": "LT4",
+          "at": 1798400232186
+        }
+      ]
+    },
+    "region": "NA/SA"
   }
 }
