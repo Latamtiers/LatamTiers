@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798509934977,
-    "lastUpdateHuman": "2026-12-29 02:05:34 UTC",
+    "lastUpdate": 1798536304150,
+    "lastUpdateHuman": "2026-12-29 09:25:04 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -5586,7 +5586,7 @@
     "region": "NA"
   },
   "1286460451915300891": {
-    "nick": "sSwaggah",
+    "nick": "9x19Cubann",
     "modes": {
       "crystal": [
         {
@@ -10450,7 +10450,7 @@
     "region": "NA"
   },
   "1128139686477561956": {
-    "nick": "lFrieren",
+    "nick": "17flyy",
     "modes": {},
     "region": "SA"
   },
@@ -13424,7 +13424,7 @@
     "region": "SA"
   },
   "1116817777651630243": {
-    "nick": "VentiladorV",
+    "nick": "Emmauve",
     "modes": {
       "nethpot": [
         {
@@ -17891,7 +17891,7 @@
     "region": "SA"
   },
   "1441566022841794704": {
-    "nick": "JoshuaKimmich9",
+    "nick": "F3rragamo",
     "modes": {
       "nethpot": [
         {
@@ -19666,7 +19666,7 @@
     "region": "NA/SA"
   },
   "1451044288308969540": {
-    "nick": "lweiiz",
+    "nick": "vzeq_",
     "modes": {},
     "region": "SA"
   },
@@ -21071,7 +21071,7 @@
     "region": "NA"
   },
   "1366156541551575140": {
-    "nick": "Velvih",
+    "nick": "chevxlr",
     "modes": {},
     "region": "NA"
   },
@@ -21550,7 +21550,7 @@
     "region": "NA"
   },
   "1440530996700254309": {
-    "nick": "LuckEr0me",
+    "nick": "TeodoroLaArdilla",
     "modes": {
       "uhc": [
         {
@@ -21718,7 +21718,7 @@
     "region": "NA/EU"
   },
   "999110641874903113": {
-    "nick": "alonsogabbana",
+    "nick": "QuitenLosColicos",
     "modes": {
       "nethpot": [
         {
@@ -23134,5 +23134,20 @@
       ]
     },
     "region": "SA"
+  },
+  "1396378874190893110": {
+    "nick": "Dawn200",
+    "modes": {},
+    "region": "SA/AS"
+  },
+  "1541149983733055551": {
+    "nick": "MorbidDemon",
+    "modes": {},
+    "region": "AS"
+  },
+  "1531754707566067803": {
+    "nick": "GlacialApex",
+    "modes": {},
+    "region": "NA"
   }
 }
