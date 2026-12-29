@@ -2052,7 +2052,7 @@
         "CRYSTAL",
         "MAZO"
       ],
-      "tests": 100
+      "tests": 101
     },
     "staff": null
   },
@@ -6424,7 +6424,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 88
+      "tests": 95
     },
     "staff": {
       "rango": "Sr. Mod"
@@ -9112,6 +9112,10 @@
     "nick": "GuapiSinho3",
     "region": "NA",
     "tiers": {
+      "CRYSTAL": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-28T23:23:17.888352+00:00"
+      },
       "DIAMOND POT": {
         "tier": "LT3",
         "obtained_at": "2026-11-14T18:08:40.261556+00:00"
@@ -9121,7 +9125,8 @@
     "cuenta": "premium",
     "uuid": "74612f19-4f2d-4854-954a-db693a3e8aba",
     "peaks": {
-      "DIAMOND POT": "LT3"
+      "DIAMOND POT": "LT3",
+      "CRYSTAL": "HT5"
     },
     "tester": null,
     "staff": null
@@ -9212,13 +9217,7 @@
       "UHC": "LT3",
       "MAZO": "HT4"
     },
-    "tester": {
-      "rango": "Trial Tester",
-      "modalidades": [
-        "UHC"
-      ],
-      "tests": 20
-    },
+    "tester": null,
     "staff": null
   },
   "776284957412163584": {
@@ -11118,8 +11117,8 @@
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "HT5",
-        "obtained_at": "2026-11-20T21:57:30.679968+00:00"
+        "tier": "LT5",
+        "obtained_at": "2026-12-28T23:37:42.206103+00:00"
       },
       "SWORD": {
         "tier": "LT4",
@@ -11459,8 +11458,8 @@
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "LT5",
-        "obtained_at": "2026-12-17T00:52:59.817555+00:00"
+        "tier": "HT5",
+        "obtained_at": "2026-12-28T23:40:57.542227+00:00"
       },
       "UHC": {
         "tier": "LT4",
@@ -11479,7 +11478,7 @@
     "cuenta": "premium",
     "uuid": "6530854b-fea7-4025-bbf8-4a53ddcd42e1",
     "peaks": {
-      "CRYSTAL": "LT5",
+      "CRYSTAL": "HT5",
       "UHC": "LT4",
       "DIAMOND POT": "LT4",
       "AXE": "LT4"
@@ -14151,6 +14150,24 @@
     "cuenta": "premium",
     "uuid": "77c5c8c0-24ee-4ba3-9c27-6be31df8e992",
     "peaks": {},
+    "tester": null,
+    "staff": null
+  },
+  "1004054125975191703": {
+    "nick": "Vxl3n",
+    "region": "SA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT5",
+        "obtained_at": "2026-12-28T23:46:06.036346+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "83295f1d-5b56-491e-b427-4d6c3b78ffcc",
+    "peaks": {
+      "CRYSTAL": "LT5"
+    },
     "tester": null,
     "staff": null
   },
@@ -16981,6 +16998,24 @@
     "tester": null,
     "staff": null
   },
+  "1552718818416136292": {
+    "nick": "ItzAlice_PY",
+    "region": "SA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "HT4",
+        "obtained_at": "2026-12-29T00:10:11.767570+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "cracked",
+    "uuid": null,
+    "peaks": {
+      "CRYSTAL": "HT4"
+    },
+    "tester": null,
+    "staff": null
+  },
   "1454942532340551916": {
     "nick": "Emer123",
     "region": "SA",
@@ -18685,7 +18720,7 @@
     "staff": null
   },
   "1429255610872107110": {
-    "nick": "RandoKs",
+    "nick": "byyd54",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -20615,13 +20650,7 @@
       "SWORD": "LT3",
       "UHC": "HT5"
     },
-    "tester": {
-      "rango": "Trial Tester",
-      "modalidades": [
-        "NETHPOT"
-      ],
-      "tests": 15
-    },
+    "tester": null,
     "staff": null
   },
   "1073035608919920771": {
@@ -21359,7 +21388,7 @@
     "staff": null
   },
   "1494836886760587305": {
-    "nick": "BeanCatTap",
+    "nick": "iPibbleNow",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -22375,7 +22404,7 @@
     "staff": null
   },
   "769446995857113109": {
-    "nick": "HT2Cart",
+    "nick": "Rom4n____",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -28594,7 +28623,7 @@
       "AXE": "HT3"
     },
     "tester": {
-      "rango": "Trial Tester",
+      "rango": "Verified Tester",
       "modalidades": [
         "AXE"
       ],
@@ -29081,19 +29110,6 @@
     },
     "tester": null,
     "staff": null
-  },
-  "1381998071734468728": {
-    "nick": null,
-    "region": null,
-    "tiers": {},
-    "verificado": false,
-    "cuenta": null,
-    "uuid": null,
-    "peaks": {},
-    "tester": null,
-    "staff": {
-      "rango": "Trial Mod"
-    }
   },
   "1351133223693975602": {
     "nick": "K3xyz",
@@ -29595,7 +29611,12 @@
   "1248393170417614968": {
     "nick": "Cosmo0208",
     "region": "NA/SA",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-28T23:15:31.122801+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "0bf0428b-40b8-4c85-ac3a-abdf48daaba0",
@@ -31800,7 +31821,7 @@
       "SMP": "LT3"
     },
     "tester": {
-      "rango": "Trial Tester",
+      "rango": "Verified Tester",
       "modalidades": [
         "SMP"
       ],
@@ -34047,13 +34068,19 @@
   "1185048125291905047": {
     "nick": "JustFlow_",
     "region": "SA",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-28T23:28:10.738172+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "59720718-5a9f-445a-a46c-9e75d9bc0961",
     "peaks": {
       "UHC": "LT4",
-      "SWORD": "HT4"
+      "SWORD": "HT4",
+      "CRYSTAL": "HT5"
     },
     "tester": null,
     "staff": null
@@ -35570,7 +35597,7 @@
     "staff": null
   },
   "1248628027013988478": {
-    "nick": "Quake_MC1",
+    "nick": "Quake_MC",
     "region": "EU",
     "tiers": {},
     "verificado": true,

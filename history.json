@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798483562663,
-    "lastUpdateHuman": "2026-12-28 18:46:02 UTC",
+    "lastUpdate": 1798509934977,
+    "lastUpdateHuman": "2026-12-29 02:05:34 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -2424,7 +2424,7 @@
     "region": "NA"
   },
   "1494836886760587305": {
-    "nick": "BeanCatTap",
+    "nick": "iPibbleNow",
     "modes": {
       "crystal": [
         {
@@ -6414,6 +6414,10 @@
         {
           "tier": "HT5",
           "at": 1797469372645
+        },
+        {
+          "tier": "LT4",
+          "at": 1798499731122
         }
       ],
       "uhc": [
@@ -11100,7 +11104,7 @@
     "region": "SA"
   },
   "769446995857113109": {
-    "nick": "HT2Cart",
+    "nick": "Rom4n____",
     "modes": {
       "crystal": [
         {
@@ -12557,7 +12561,14 @@
   },
   "1185048125291905047": {
     "nick": "JustFlow_",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1798500490738
+        }
+      ]
+    },
     "region": "SA"
   },
   "1032370085790232630": {
@@ -14884,6 +14895,10 @@
         {
           "tier": "HT5",
           "at": 1795211850679
+        },
+        {
+          "tier": "LT5",
+          "at": 1798501062206
         }
       ],
       "nethpot": [
@@ -15626,7 +15641,7 @@
     "region": "AS"
   },
   "1248628027013988478": {
-    "nick": "Quake_MC1",
+    "nick": "Quake_MC",
     "modes": {},
     "region": "EU"
   },
@@ -17104,7 +17119,7 @@
     "region": "NA"
   },
   "1429255610872107110": {
-    "nick": "RandoKs",
+    "nick": "byyd54",
     "modes": {},
     "region": "NA"
   },
@@ -17785,7 +17800,14 @@
   },
   "1137803308711563325": {
     "nick": "GuapiSinho3",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1798500197888
+        }
+      ]
+    },
     "region": "NA"
   },
   "1528931011495202827": {
@@ -21999,6 +22021,10 @@
         {
           "tier": "LT5",
           "at": 1797468779817
+        },
+        {
+          "tier": "HT5",
+          "at": 1798501257542
         }
       ],
       "uhc": [
@@ -23084,5 +23110,29 @@
       ]
     },
     "region": "NA/SA"
+  },
+  "1004054125975191703": {
+    "nick": "Vxl3n",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1798501566036
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1552718818416136292": {
+    "nick": "ItzAlice_PY",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT4",
+          "at": 1798503011767
+        }
+      ]
+    },
+    "region": "SA"
   }
 }
