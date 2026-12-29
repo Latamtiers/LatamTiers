@@ -8814,7 +8814,7 @@
     "staff": null
   },
   "1519515486079942839": {
-    "nick": "Esteban_Cote",
+    "nick": "tuksonbtw",
     "region": "NA",
     "tiers": {
       "NETHPOT": {
@@ -17028,7 +17028,7 @@
     "staff": null
   },
   "1505386660337291296": {
-    "nick": "Zlipy_",
+    "nick": "9x19Zlipy",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -22146,7 +22146,13 @@
       "AXE": "HT4",
       "SMP": "LT5"
     },
-    "tester": null,
+    "tester": {
+      "rango": "Trial Tester",
+      "modalidades": [
+        "SWORD"
+      ],
+      "tests": 0
+    },
     "staff": null
   },
   "536373743425945620": {
