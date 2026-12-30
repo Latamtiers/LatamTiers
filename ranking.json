@@ -133,6 +133,10 @@
     "nick": "tedda",
     "region": "NA/SA",
     "tiers": {
+      "CRYSTAL": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-30T06:47:16.579202+00:00"
+      },
       "SWORD": {
         "tier": "HT4",
         "obtained_at": "2026-12-29T20:50:23.696744+00:00"
@@ -145,7 +149,7 @@
       "NETHPOT": "LT4",
       "DIAMOND POT": "HT4",
       "AXE": "HT5",
-      "CRYSTAL": "LT5",
+      "CRYSTAL": "HT5",
       "SMP": "LT5",
       "SWORD": "HT4"
     },
@@ -1146,7 +1150,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 267
+      "tests": 269
     },
     "staff": {
       "rango": "Discord Mod"
@@ -1440,6 +1444,24 @@
     "peaks": {
       "DIAMOND POT": "LT3",
       "NETHPOT": "LT3"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1239399688852078704": {
+    "nick": "Autis4917",
+    "region": "SA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-30T07:45:19.992630+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "cracked",
+    "uuid": null,
+    "peaks": {
+      "CRYSTAL": "LT3"
     },
     "tester": null,
     "staff": null
@@ -6448,7 +6470,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 95
+      "tests": 101
     },
     "staff": {
       "rango": "Sr. Mod"
@@ -14827,6 +14849,24 @@
     "cuenta": "premium",
     "uuid": "c0b19a8e-be64-49db-b257-167db27999d7",
     "peaks": {},
+    "tester": null,
+    "staff": null
+  },
+  "1525240326384652460": {
+    "nick": "niinobeneedetto",
+    "region": "NA/SA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "HT5",
+        "obtained_at": "2026-12-30T08:07:52.718693+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "f6f728a9-d71e-406a-af2b-72949bf6d6ed",
+    "peaks": {
+      "CRYSTAL": "HT5"
+    },
     "tester": null,
     "staff": null
   },
@@ -24616,7 +24656,7 @@
     "staff": null
   },
   "1546899345021079644": {
-    "nick": "qzrven",
+    "nick": "SoloYoloo",
     "region": "EU",
     "tiers": {
       "NETHPOT": {
@@ -27106,11 +27146,18 @@
   "1545844829039099905": {
     "nick": "Terseou7",
     "region": "SA",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-30T06:51:04.662974+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "cracked",
     "uuid": null,
-    "peaks": {},
+    "peaks": {
+      "CRYSTAL": "LT3"
+    },
     "tester": null,
     "staff": null
   },
@@ -29041,6 +29088,24 @@
     "uuid": "8707144a-6e4c-4470-ac6b-34ad0b2f8702",
     "peaks": {
       "NETHPOT": "LT4"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1561487476948729909": {
+    "nick": "4w1x",
+    "region": "SA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT4",
+        "obtained_at": "2026-12-30T07:54:04.709076+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "29adbcf0-5cc5-4ec7-9326-144e2f32f6d1",
+    "peaks": {
+      "CRYSTAL": "LT4"
     },
     "tester": null,
     "staff": null
@@ -31320,6 +31385,10 @@
     "nick": "Arosorio",
     "region": "NA/SA",
     "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2026-12-30T03:09:07.173918+00:00"
+      },
       "DIAMOND POT": {
         "tier": "HT4",
         "obtained_at": "2026-12-12T19:25:13.270578+00:00"
@@ -31329,7 +31398,8 @@
     "cuenta": "premium",
     "uuid": "343e77d6-fbed-4825-bc15-e40a23f78224",
     "peaks": {
-      "DIAMOND POT": "HT4"
+      "DIAMOND POT": "HT4",
+      "CRYSTAL": "LT3"
     },
     "tester": null,
     "staff": null
@@ -32278,8 +32348,8 @@
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "HT4",
-        "obtained_at": "2026-11-27T03:43:32.014017+00:00"
+        "tier": "HT5",
+        "obtained_at": "2026-12-30T03:03:49.183614+00:00"
       },
       "UHC": {
         "tier": "LT5",
@@ -34774,8 +34844,8 @@
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
-        "tier": "LT4",
-        "obtained_at": "2026-12-12T04:10:07.344258+00:00"
+        "tier": "HT5",
+        "obtained_at": "2026-12-30T06:39:02.217947+00:00"
       },
       "UHC": {
         "tier": "HT5",
