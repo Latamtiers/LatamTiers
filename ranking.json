@@ -6391,7 +6391,7 @@
     "staff": null
   },
   "1421983718049972316": {
-    "nick": "iDxpNow",
+    "nick": "iLockInNow",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -13874,7 +13874,9 @@
       "UHC": "LT4"
     },
     "tester": null,
-    "staff": null
+    "staff": {
+      "rango": "Trial Mod"
+    }
   },
   "1016829281072062464": {
     "nick": "totitodiaa",
@@ -28516,7 +28518,7 @@
     "staff": null
   },
   "899008666454335538": {
-    "nick": "Kaedeeh",
+    "nick": "Swimfyp",
     "region": "SA",
     "tiers": {
       "NETHPOT": {
