@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798672410880,
-    "lastUpdateHuman": "2026-12-30 23:13:30 UTC",
+    "lastUpdate": 1798688548421,
+    "lastUpdateHuman": "2026-12-31 03:42:28 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -5346,6 +5346,12 @@
         {
           "tier": "HT4",
           "at": 1797128817500
+        }
+      ],
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1798683672106
         }
       ]
     },
@@ -16748,7 +16754,7 @@
     "region": "SA"
   },
   "536373743425945620": {
-    "nick": "Lemonaid0",
+    "nick": "Lemonaid67",
     "modes": {},
     "region": "NA"
   },
@@ -19340,6 +19346,10 @@
         {
           "tier": "LT4",
           "at": 1795655864025
+        },
+        {
+          "tier": "LT3",
+          "at": 1798680552833
         }
       ]
     },
@@ -19447,7 +19457,7 @@
     "region": "SA"
   },
   "702726313395617813": {
-    "nick": "bvk1",
+    "nick": "JesusitoFreeFire",
     "modes": {
       "crystal": [
         {
@@ -22445,7 +22455,7 @@
     "region": "SA"
   },
   "1213374279228456970": {
-    "nick": "K4kz",
+    "nick": "PablitoFreeFire",
     "modes": {
       "uhc": [
         {
@@ -22858,7 +22868,7 @@
     "region": "AS"
   },
   "1231797852506951725": {
-    "nick": "desconocernos",
+    "nick": "YTTakis_Rl",
     "modes": {
       "uhc": [
         {
@@ -23423,7 +23433,14 @@
   },
   "1455365772049383496": {
     "nick": "60_p",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1798676989110
+        }
+      ]
+    },
     "region": "SA"
   },
   "1472332315597476004": {
@@ -23494,5 +23511,22 @@
       ]
     },
     "region": "EU"
+  },
+  "1324705068041240620": {
+    "nick": "Knoedel13",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT4",
+          "at": 1798675472284
+        }
+      ]
+    },
+    "region": "NA/EU"
+  },
+  "843945214493458492": {
+    "nick": "TheL30Hans",
+    "modes": {},
+    "region": "NA/SA"
   }
 }
