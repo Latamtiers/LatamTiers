@@ -1287,6 +1287,10 @@
     "nick": "vTomnx7",
     "region": "NA/SA",
     "tiers": {
+      "CRYSTAL": {
+        "tier": "LT5",
+        "obtained_at": "2027-01-01T04:43:21.123951+00:00"
+      },
       "AXE": {
         "tier": "HT5",
         "obtained_at": "2026-12-24T23:14:53.854807+00:00"
@@ -1296,7 +1300,8 @@
     "cuenta": "premium",
     "uuid": "0648fa7f-33cc-4511-9cd6-6e092907b728",
     "peaks": {
-      "AXE": "HT5"
+      "AXE": "HT5",
+      "CRYSTAL": "LT5"
     },
     "tester": null,
     "staff": null
@@ -3092,11 +3097,18 @@
   "1116630185555529788": {
     "nick": "Bruxnn",
     "region": "AS",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT5",
+        "obtained_at": "2027-01-01T04:19:15.913028+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "8e8cb092-907f-4b7a-85e8-ee38dd059b3f",
-    "peaks": {},
+    "peaks": {
+      "CRYSTAL": "LT5"
+    },
     "tester": null,
     "staff": null
   },
@@ -6329,7 +6341,7 @@
     "staff": null
   },
   "759285226391339029": {
-    "nick": "Cr0mnixDeLuci",
+    "nick": "Cr0mnixNoKB",
     "region": "NA",
     "tiers": {},
     "verificado": true,
@@ -6782,7 +6794,7 @@
       "modalidades": [
         "SWORD"
       ],
-      "tests": 4
+      "tests": 5
     },
     "staff": null
   },
@@ -11192,11 +11204,18 @@
   "1435997556965380157": {
     "nick": "zJxizto",
     "region": "NA",
-    "tiers": {},
+    "tiers": {
+      "SWORD": {
+        "tier": "LT3",
+        "obtained_at": "2027-01-01T02:45:18.370834+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "0dcba6cf-8cf7-4d38-beba-1bf01cf431e1",
-    "peaks": {},
+    "peaks": {
+      "SWORD": "LT3"
+    },
     "tester": null,
     "staff": null
   },
@@ -11542,7 +11561,7 @@
     "staff": null
   },
   "370717968352542722": {
-    "nick": "Bompi2010",
+    "nick": "enerbo",
     "region": "SA",
     "tiers": {
       "MAZO": {
@@ -11730,6 +11749,17 @@
     "verificado": true,
     "cuenta": "premium",
     "uuid": "300ffe8e-a0b5-4824-92a7-29f0b0e0e329",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
+  "1475919220788301888": {
+    "nick": "darisnethvio",
+    "region": "SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "e83e8de1-9a43-4a1d-8b88-f8df90fd1d6f",
     "peaks": {},
     "tester": null,
     "staff": null
@@ -13514,6 +13544,24 @@
       "UHC": "LT5",
       "DIAMOND POT": "HT5",
       "AXE": "LT5"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1585167889604939780": {
+    "nick": "sweetlv",
+    "region": "NA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2027-01-01T05:06:51.630622+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "d225734b-0598-44aa-91c4-621f72820877",
+    "peaks": {
+      "CRYSTAL": "LT3"
     },
     "tester": null,
     "staff": null
@@ -23216,7 +23264,7 @@
     "staff": null
   },
   "312776332994019351": {
-    "nick": "Bompi2010",
+    "nick": "enerbo",
     "region": "SA",
     "tiers": {
       "CRYSTAL": {
@@ -23311,6 +23359,24 @@
     "uuid": "223149fa-8fad-4c2d-a479-826f89e479c3",
     "peaks": {
       "MAZO": "LT3"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1480957848312872971": {
+    "nick": "Itz_kitoloko",
+    "region": "NA",
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "HT5",
+        "obtained_at": "2027-01-01T04:38:05.197775+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "52b6a026-99e1-4239-a5bd-d5aa5a584ce0",
+    "peaks": {
+      "CRYSTAL": "HT5"
     },
     "tester": null,
     "staff": null
@@ -24549,7 +24615,7 @@
     "staff": null
   },
   "1377876617136701451": {
-    "nick": "Jairox20",
+    "nick": "FsokMorbo",
     "region": "NA",
     "tiers": {
       "CRYSTAL": {
@@ -31134,7 +31200,7 @@
       "modalidades": [
         "CRYSTAL"
       ],
-      "tests": 112
+      "tests": 116
     },
     "staff": {
       "rango": "Sr. Mod"
@@ -35949,7 +36015,7 @@
     "staff": null
   },
   "1272754462259282012": {
-    "nick": "FluxxyGirl",
+    "nick": "Swetiily",
     "region": "NA",
     "tiers": {
       "NETHPOT": {

@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798762026588,
-    "lastUpdateHuman": "2027-01-01 00:07:06 UTC",
+    "lastUpdate": 1798785630727,
+    "lastUpdateHuman": "2027-01-01 06:40:30 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -12193,7 +12193,7 @@
     "region": "NA"
   },
   "1377876617136701451": {
-    "nick": "Jairox20",
+    "nick": "FsokMorbo",
     "modes": {
       "crystal": [
         {
@@ -15784,7 +15784,7 @@
     "region": "NA"
   },
   "759285226391339029": {
-    "nick": "Cr0mnixDeLuci",
+    "nick": "Cr0mnixNoKB",
     "modes": {},
     "region": "NA"
   },
@@ -17745,7 +17745,7 @@
     "region": "NA"
   },
   "370717968352542722": {
-    "nick": "Bompi2010",
+    "nick": "enerbo",
     "modes": {},
     "region": "SA"
   },
@@ -18157,7 +18157,7 @@
     "region": "NA/EU"
   },
   "312776332994019351": {
-    "nick": "Bompi2010",
+    "nick": "enerbo",
     "modes": {
       "crystal": [
         {
@@ -19640,7 +19640,7 @@
     "region": "NA"
   },
   "1272754462259282012": {
-    "nick": "FluxxyGirl",
+    "nick": "Swetiily",
     "modes": {
       "nethpot": [
         {
@@ -22300,7 +22300,14 @@
   },
   "1116630185555529788": {
     "nick": "Bruxnn",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1798777155913
+        }
+      ]
+    },
     "region": "AS"
   },
   "1429297855759253634": {
@@ -22921,7 +22928,14 @@
   },
   "1435997556965380157": {
     "nick": "zJxizto",
-    "modes": {},
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1798771518370
+        }
+      ]
+    },
     "region": "NA"
   },
   "1078748553494675568": {
@@ -23023,6 +23037,12 @@
         {
           "tier": "HT5",
           "at": 1798154093854
+        }
+      ],
+      "crystal": [
+        {
+          "tier": "LT5",
+          "at": 1798778601123
         }
       ]
     },
@@ -23576,6 +23596,35 @@
   "1482956606051323915": {
     "nick": "icqn1c",
     "modes": {},
+    "region": "NA"
+  },
+  "1475919220788301888": {
+    "nick": "darisnethvio",
+    "modes": {},
+    "region": "SA"
+  },
+  "1585167889604939780": {
+    "nick": "sweetlv",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1798780011630
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1480957848312872971": {
+    "nick": "Itz_kitoloko",
+    "modes": {
+      "crystal": [
+        {
+          "tier": "HT5",
+          "at": 1798778285197
+        }
+      ]
+    },
     "region": "NA"
   }
 }
