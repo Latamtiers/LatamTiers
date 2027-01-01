@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798817003205,
-    "lastUpdateHuman": "2027-01-01 15:23:23 UTC",
+    "lastUpdate": 1798839878070,
+    "lastUpdateHuman": "2027-01-01 21:44:38 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -2042,7 +2042,7 @@
     "region": "NA"
   },
   "1528904236589387858": {
-    "nick": "EnderIsagi",
+    "nick": "endersinn",
     "modes": {
       "sword": [
         {
@@ -4950,7 +4950,7 @@
     "region": "NA"
   },
   "1390380843209461800": {
-    "nick": "yklp",
+    "nick": "GeassOnSight",
     "modes": {
       "nethpot": [
         {
@@ -10479,7 +10479,7 @@
     "region": "SA"
   },
   "1470165990561026250": {
-    "nick": "67kz",
+    "nick": "fwxiic",
     "modes": {},
     "region": "EU"
   },
@@ -12263,7 +12263,7 @@
     "region": "SA"
   },
   "724677490953551973": {
-    "nick": "67kz",
+    "nick": "fwxiic",
     "modes": {},
     "region": "EU"
   },
@@ -17760,7 +17760,7 @@
     "region": "EU"
   },
   "1351133223693975602": {
-    "nick": "K3xyz",
+    "nick": "trugm",
     "modes": {},
     "region": "AS"
   },
@@ -22462,6 +22462,12 @@
           "tier": "HT4",
           "at": 1798577423696
         }
+      ],
+      "uhc": [
+        {
+          "tier": "LT4",
+          "at": 1798835867450
+        }
       ]
     },
     "region": "NA/SA"
@@ -23561,7 +23567,14 @@
   },
   "1419402598422675617": {
     "nick": "Pyl5549",
-    "modes": {},
+    "modes": {
+      "smp": [
+        {
+          "tier": "LT3",
+          "at": 1798837909329
+        }
+      ]
+    },
     "region": "EU"
   },
   "1207033926607052830": {
@@ -23660,5 +23673,56 @@
     "nick": "sigmadabahia202",
     "modes": {},
     "region": "SA"
+  },
+  "1059370430898647141": {
+    "nick": "boxed_by_domcus",
+    "modes": {},
+    "region": "EU"
+  },
+  "1519856792450891969": {
+    "nick": "mykagoated",
+    "modes": {
+      "uhc": [
+        {
+          "tier": "HT5",
+          "at": 1798834922867
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1089221440085180526": {
+    "nick": "SansCulotteXDXD2",
+    "modes": {
+      "uhc": [
+        {
+          "tier": "LT5",
+          "at": 1798837316416
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1546568121433718795": {
+    "nick": "xqSox",
+    "modes": {},
+    "region": "EU"
+  },
+  "802546128817225728": {
+    "nick": "plurrys",
+    "modes": {
+      "uhc": [
+        {
+          "tier": "HT5",
+          "at": 1798837821419
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "807770746474594304": {
+    "nick": "Tranquish",
+    "modes": {},
+    "region": "NA"
   }
 }
