@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798743545337,
-    "lastUpdateHuman": "2026-12-31 18:59:05 UTC",
+    "lastUpdate": 1798762026588,
+    "lastUpdateHuman": "2027-01-01 00:07:06 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -1622,6 +1622,10 @@
         {
           "tier": "LT5",
           "at": 1790980005173
+        },
+        {
+          "tier": "HT5",
+          "at": 1798760103699
         }
       ],
       "sword": [
@@ -3805,7 +3809,7 @@
     "region": "NA"
   },
   "1274143435988926518": {
-    "nick": "wFlex_",
+    "nick": "19Flexx",
     "modes": {
       "uhc": [
         {
@@ -9514,7 +9518,7 @@
     "region": "NA"
   },
   "1038773783286255726": {
-    "nick": "RigelKen",
+    "nick": "Rigelwoo",
     "modes": {
       "nethpot": [
         {
@@ -10080,7 +10084,7 @@
     "region": "SA"
   },
   "1467532256091443515": {
-    "nick": "L2L_larausitouwu",
+    "nick": "larausito_7w7",
     "modes": {},
     "region": "NA"
   },
@@ -15031,7 +15035,7 @@
     "region": "NA/EU"
   },
   "775177317923684382": {
-    "nick": "scytizen",
+    "nick": "LOCADA4MODEL",
     "modes": {
       "nethpot": [
         {
@@ -15103,7 +15107,7 @@
     "region": "SA"
   },
   "1484963955096162415": {
-    "nick": "MilanesaCyborg",
+    "nick": "AgusixMoser",
     "modes": {
       "smp": [
         {
@@ -17155,7 +17159,7 @@
     "region": "NA"
   },
   "1523333482858942599": {
-    "nick": "K3vinJuegaJuegos",
+    "nick": "Ovejinoo",
     "modes": {},
     "region": "NA"
   },
@@ -17776,7 +17780,7 @@
     "region": "SA"
   },
   "1479521236638892112": {
-    "nick": "ItzAndrww_",
+    "nick": "NotM00nxz_",
     "modes": {},
     "region": "NA"
   },
@@ -20913,6 +20917,12 @@
           "tier": "HT4",
           "at": 1796682533805
         }
+      ],
+      "sword": [
+        {
+          "tier": "HT5",
+          "at": 1798756245201
+        }
       ]
     },
     "region": "NA/SA"
@@ -23528,5 +23538,44 @@
     "nick": "TheL30Hans",
     "modes": {},
     "region": "NA/SA"
+  },
+  "1419402598422675617": {
+    "nick": "Pyl5549",
+    "modes": {},
+    "region": "EU"
+  },
+  "1207033926607052830": {
+    "nick": "Solenario",
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT4",
+          "at": 1798757110017
+        }
+      ]
+    },
+    "region": "SA"
+  },
+  "1378098546196348999": {
+    "nick": "Kaizen_TTT",
+    "modes": {},
+    "region": "EU"
+  },
+  "917726998196006953": {
+    "nick": "anhx",
+    "modes": {
+      "sword": [
+        {
+          "tier": "LT3",
+          "at": 1798757628787
+        }
+      ]
+    },
+    "region": "NA"
+  },
+  "1482956606051323915": {
+    "nick": "icqn1c",
+    "modes": {},
+    "region": "NA"
   }
 }
