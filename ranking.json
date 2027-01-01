@@ -1573,6 +1573,17 @@
     "tester": null,
     "staff": null
   },
+  "1461925411389706323": {
+    "nick": "Yakix",
+    "region": "NA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "5b32206f-6437-4714-98f0-b5c2eca88848",
+    "peaks": {},
+    "tester": null,
+    "staff": null
+  },
   "1526025640199848059": {
     "nick": "1p3w",
     "region": "NA",
@@ -6794,7 +6805,7 @@
       "modalidades": [
         "SWORD"
       ],
-      "tests": 5
+      "tests": 7
     },
     "staff": null
   },
@@ -8616,16 +8627,7 @@
   "976775288853766154": {
     "nick": "Im_Zealous",
     "region": "EU",
-    "tiers": {
-      "SWORD": {
-        "tier": "LT4",
-        "obtained_at": "2026-10-08T03:30:02.249578+00:00"
-      },
-      "MAZO": {
-        "tier": "HT4",
-        "obtained_at": "2026-10-08T03:16:09.108145+00:00"
-      }
-    },
+    "tiers": {},
     "verificado": true,
     "cuenta": "premium",
     "uuid": "1d5050cd-e69a-4c52-adff-a9f6587d2726",
@@ -16169,7 +16171,7 @@
     "staff": null
   },
   "1429914902096642230": {
-    "nick": "Shxrkzy_",
+    "nick": "Cl3ent",
     "region": "NA",
     "tiers": {
       "MAZO": {
@@ -17562,6 +17564,24 @@
     "tester": null,
     "staff": null
   },
+  "1424466716083097732": {
+    "nick": "OtraNocheSinElla",
+    "region": "NA",
+    "tiers": {
+      "SWORD": {
+        "tier": "LT4",
+        "obtained_at": "2027-01-01T07:42:18.484531+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "a320c515-94a5-4f08-8306-ad7a7bd62983",
+    "peaks": {
+      "SWORD": "LT4"
+    },
+    "tester": null,
+    "staff": null
+  },
   "769800109981958144": {
     "nick": "TheRealSevenSix",
     "region": "SA",
@@ -17740,6 +17760,24 @@
     "uuid": "874bc0c8-ef72-48f3-93ad-1c882741b04e",
     "peaks": {
       "SWORD": "LT5"
+    },
+    "tester": null,
+    "staff": null
+  },
+  "1460264609469562921": {
+    "nick": "Michelamy",
+    "region": "SA",
+    "tiers": {
+      "SWORD": {
+        "tier": "LT3",
+        "obtained_at": "2027-01-01T07:29:14.210726+00:00"
+      }
+    },
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "1ef333d7-d40a-4a23-a146-b891104249b4",
+    "peaks": {
+      "SWORD": "LT3"
     },
     "tester": null,
     "staff": null
@@ -21254,6 +21292,17 @@
     "peaks": {
       "UHC": "LT4"
     },
+    "tester": null,
+    "staff": null
+  },
+  "1210996604153237504": {
+    "nick": "sigmadabahia202",
+    "region": "SA",
+    "tiers": {},
+    "verificado": true,
+    "cuenta": "premium",
+    "uuid": "0300d2e2-cbc9-4999-a3a0-4e0702373b41",
+    "peaks": {},
     "tester": null,
     "staff": null
   },
