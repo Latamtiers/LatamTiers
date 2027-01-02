@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798839878070,
-    "lastUpdateHuman": "2027-01-01 21:44:38 UTC",
+    "lastUpdate": 1798856066337,
+    "lastUpdateHuman": "2027-01-02 02:14:26 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -8700,7 +8700,7 @@
     "region": "SA"
   },
   "1551122740776534026": {
-    "nick": "Lolizinha67",
+    "nick": "PapaiLulita",
     "modes": {},
     "region": "SA"
   },
@@ -11987,7 +11987,7 @@
     "region": "SA"
   },
   "525465548994379786": {
-    "nick": "carlitosrun2006",
+    "nick": "PublicLogs549078",
     "modes": {},
     "region": "SA"
   },
@@ -15873,7 +15873,7 @@
     "region": "EU"
   },
   "1527408653995475104": {
-    "nick": "Nyrqox",
+    "nick": "zTwaks_",
     "modes": {
       "nethpot": [
         {
@@ -20962,7 +20962,7 @@
     "region": "SA"
   },
   "1353083851186114713": {
-    "nick": "UnaNocheSinGampi",
+    "nick": "SinfonyOfGod",
     "modes": {
       "nethpot": [
         {
@@ -22285,7 +22285,14 @@
   },
   "713826617943916615": {
     "nick": "aladelindo",
-    "modes": {},
+    "modes": {
+      "crystal": [
+        {
+          "tier": "LT3",
+          "at": 1798850879374
+        }
+      ]
+    },
     "region": "SA"
   },
   "1302219198281416827": {

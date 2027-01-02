@@ -4009,7 +4009,7 @@
     "staff": null
   },
   "1527408653995475104": {
-    "nick": "Nyrqox",
+    "nick": "zTwaks_",
     "region": "NA",
     "tiers": {
       "NETHPOT": {
@@ -12397,7 +12397,7 @@
       "tests": 91
     },
     "staff": {
-      "rango": "Trial Mod"
+      "rango": "Discord Mod"
     }
   },
   "1359619290042728614": {
@@ -16974,11 +16974,18 @@
   "713826617943916615": {
     "nick": "aladelindo",
     "region": "SA",
-    "tiers": {},
+    "tiers": {
+      "CRYSTAL": {
+        "tier": "LT3",
+        "obtained_at": "2027-01-02T00:47:59.374797+00:00"
+      }
+    },
     "verificado": true,
     "cuenta": "premium",
     "uuid": "a69586e9-2b29-4d01-b7a5-2ea0b4746f6b",
-    "peaks": {},
+    "peaks": {
+      "CRYSTAL": "LT3"
+    },
     "tester": null,
     "staff": null
   },
@@ -24009,7 +24016,7 @@
     "staff": null
   },
   "1551122740776534026": {
-    "nick": "Lolizinha67",
+    "nick": "PapaiLulita",
     "region": "SA",
     "tiers": {},
     "verificado": true,
@@ -26643,7 +26650,7 @@
     "staff": null
   },
   "1353083851186114713": {
-    "nick": "UnaNocheSinGampi",
+    "nick": "SinfonyOfGod",
     "region": "NA/SA",
     "tiers": {
       "NETHPOT": {
@@ -26907,7 +26914,7 @@
     "staff": null
   },
   "525465548994379786": {
-    "nick": "carlitosrun2006",
+    "nick": "PublicLogs549078",
     "region": "SA",
     "tiers": {},
     "verificado": true,
@@ -30157,7 +30164,7 @@
         "CRYSTAL",
         "MAZO"
       ],
-      "tests": 101
+      "tests": 104
     },
     "staff": null
   },
