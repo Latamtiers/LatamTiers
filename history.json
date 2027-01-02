@@ -30,8 +30,8 @@
     "region": "NA"
   },
   "__meta__": {
-    "lastUpdate": 1798856066337,
-    "lastUpdateHuman": "2027-01-02 02:14:26 UTC",
+    "lastUpdate": 1798881151363,
+    "lastUpdateHuman": "2027-01-02 09:12:31 UTC",
     "source": "http://mx.lunarishost.com:20037/web",
     "version": 3
   },
@@ -3003,7 +3003,7 @@
     "region": "NA"
   },
   "1490101127683768326": {
-    "nick": "zKrzys",
+    "nick": "Reruled",
     "modes": {
       "crystal": [
         {
@@ -6798,7 +6798,7 @@
     "region": "NA"
   },
   "1037487232178733180": {
-    "nick": "Vic3rTz",
+    "nick": "UneFemmeSoule",
     "modes": {
       "uhc": [
         {
@@ -7463,7 +7463,7 @@
     "region": "NA"
   },
   "982814625387139072": {
-    "nick": "SweatF3",
+    "nick": "MomazosSweat",
     "modes": {
       "sword": [
         {
@@ -11508,7 +11508,7 @@
     "region": "NA"
   },
   "1488376457708437705": {
-    "nick": "_gandalf4ever",
+    "nick": "benjaminnitgler",
     "modes": {},
     "region": "NA"
   },
@@ -18482,7 +18482,7 @@
     "region": "NA"
   },
   "1454072106378854483": {
-    "nick": "TagusEr0me",
+    "nick": "SimonLaArdilla",
     "modes": {
       "crystal": [
         {
@@ -19739,7 +19739,7 @@
     "region": "NA"
   },
   "1556371170649968724": {
-    "nick": "BleedX_",
+    "nick": "iloveyouparis",
     "modes": {
       "nethpot": [
         {
@@ -20950,7 +20950,7 @@
     "region": "AS"
   },
   "1207853069052940350": {
-    "nick": "TeAmoBernardita",
+    "nick": "Yvzw",
     "modes": {
       "nethpot": [
         {
@@ -22087,7 +22087,7 @@
     "region": "NA"
   },
   "1579230205187465237": {
-    "nick": "TagusEr0me",
+    "nick": "SimonLaArdilla",
     "modes": {
       "crystal": [
         {
@@ -22631,7 +22631,7 @@
     "region": "EU"
   },
   "1579897190753501295": {
-    "nick": "xxmbtrashxx",
+    "nick": "Zericxxn",
     "modes": {
       "crystal": [
         {
@@ -23729,6 +23729,11 @@
   },
   "807770746474594304": {
     "nick": "Tranquish",
+    "modes": {},
+    "region": "NA"
+  },
+  "1426658720754176071": {
+    "nick": "wqkii",
     "modes": {},
     "region": "NA"
   }
